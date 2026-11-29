@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-11-28/255350-255350.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255350/MediaFile_20261128_160039_036.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-29/255359-255359.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255359/MediaFile_20261129_030059_243.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දකුණු වෙරළ තීරයේ සිදුකළ මෙහෙයුමෙන් මත්ද්‍රව්‍ය බවට සැක උර 10 වැඩි ප්‍රමාණයක්</h2>
+<h2>කාර් රථයක් සහ කන්ටේනර් රථයක් මුහුණට මුහුණ ගැටී දෙදෙනෙකු මරුට</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-28/255350-255350.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-29/255359-255359.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-28/255349-255349.md"><b>මාලිමාවට බලය හිමි හිඟුරක්ගොඩ සමූපාකාර ඉන්ධන පිරවුම් හලේ ඩීසල් ටැංකියට පෙට්‍රල් දාලා</b></a> <code>Nov 28, 202609:14 PM</code></li>
-    <li><a href="News/2026-11-28/255348-255348.md"><b>දකුණු වෙරළ තීරයේදී මත්ද්‍රව්‍ය බවට සැක උර තොගයක් වෙරළාරක්ෂක දෙපාර්තමේන්තුව භාරයට</b></a> <code>Nov 28, 202608:15 PM</code></li>
-    <li><a href="News/2026-11-28/255346-255346.md"><b>ලබන 30 වැනිදා දුම්රිය ධාවනය සාමාන්‍ය පරිදි</b></a> <code>Nov 28, 202607:52 PM</code></li>
-    <li><a href="News/2026-11-28/255345-255345.md"><b>ගණකාධිකාරි සේවා සංගමය 30 වෘත්තීය ක්‍රියාමාර්ගයට නැහැ</b></a> <code>Nov 28, 202607:17 PM</code></li>
-    <li><a href="News/2026-11-28/255344-255344.md"><b>ආරක්ෂක සහ මහජන ආරක්ෂක අමාත්‍යාංශයන්වල වැය ශීර්ෂ සම්මතයි </b></a> <code>Nov 28, 202606:39 PM</code></li>
+    <li><a href="News/2026-11-29/255357-255357.md"><b>මාරක අනතුරු තුනකින් පුද්ගලයින් තිදෙනෙකු ජීවිතක්ෂයට</b></a> <code>Nov 29, 202607:38 AM</code></li>
+    <li><a href="News/2026-11-29/255356-255356.md"><b>රත්ගමදී හිටපු යුද හමුදා නිලධාරියෙකු ඝාතනය කිරීමේ සිද්ධියට තිදෙනෙකු අත්අඩංගුවට</b></a> <code>Nov 29, 202607:03 AM</code></li>
+    <li><a href="News/2026-11-29/255355-255355.md"><b>හෙට දිනයේ වැඩවර්ජනයට එක්වනවාද? -ඛනිජ තෙල් බෙදුම්කරුවන්ගේ තීරණය අද</b></a> <code>Nov 29, 202606:48 AM</code></li>
+    <li><a href="News/2026-11-29/255354-0100.md"><b>ප්‍රදේශ කිහිපයකට පස්වරු 01.00න් පසුව වැසි</b></a> <code>Nov 29, 202606:23 AM</code></li>
+    <li><a href="News/2026-11-28/255350-255350.md"><b>දකුණු වෙරළ තීරයේ සිදුකළ මෙහෙයුමෙන් මත්ද්‍රව්‍ය බවට සැක උර 10 වැඩි ප්‍රමාණයක්</b></a> <code>Nov 28, 202609:30 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-11-29/255407-255407.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255407/MediaFile_20261129_173132_374.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-30/255408-255408.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255408/MediaFile_20261130_011601_785.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දෙරටක ක්‍රීඩා හදවත් තැතිගන්වා  ආසියානු නැගීඑන ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට</h2>
+<h2>අයවැයට විරෝධය පළ කරමින් වෘත්තීය සමිති රැසක් අද වර්ජනයක - තවත් වෘත්තීය සමිති රැසක් කළු විරෝධතාවයක</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-29/255407-255407.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-30/255408-255408.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-11-30/255412-255412.md"><b>රත්ගමදී හිටපු යුද හමුදා නිලධාරියෙකු ඝාතනය  කිරීමේ සිද්ධියට තවත් අයෙකු අත්අඩංගුවට</b></a> <code>Nov 30, 202607:52 AM</code></li>
+    <li><a href="News/2026-11-30/255411-255411.md"><b>දිස්ත්‍රික්ක කිහිපයකට  ගිගුරුම් සහිත වැසි</b></a> <code>Nov 30, 202607:30 AM</code></li>
+    <li><a href="News/2026-11-30/255409-255409.md"><b>ඉන්ධන ප්‍රවාහන දුම්රියක් රාගමදී පීලි පනියි</b></a> <code>Nov 30, 202606:28 AM</code></li>
+    <li><a href="News/2026-11-29/255407-255407.md"><b>දෙරටක ක්‍රීඩා හදවත් තැතිගන්වා  ආසියානු නැගීඑන ක්‍රිකට් කිරුළ ශ්‍රී ලංකාවට</b></a> <code>Nov 29, 202610:55 PM</code></li>
     <li><a href="News/2026-11-29/255406-92-30.md"><b>ලංකා පෙට්‍රල් ඔක්ටේන් 92  මිල රුපියල් 30කින් පහළට</b></a> <code>Nov 29, 202610:00 PM</code></li>
-    <li><a href="News/2026-11-29/255405-400.md"><b>මිරිස්සෙන් හමුවූ රු. කෝටි 400ක අයිස් තොගය 'අඹගහවත්තේ සරත්'ගේ බවට සැකයක්</b></a> <code>Nov 29, 202609:49 PM</code></li>
-    <li><a href="News/2026-11-29/255404-255404.md"><b>හෙට වාර විභාග කාලසටහනේ කිසිදු වෙනසක් නැහැ - අගමැතිනිය</b></a> <code>Nov 29, 202608:50 PM</code></li>
-    <li><a href="News/2026-11-29/255403-255403.md"><b>බෙර වාදන ශිල්පී දුෂ්මන්තගේ ඝාතනයේ තවත් තොරතුරු රැසක් එළියට</b></a> <code>Nov 29, 202608:30 PM</code></li>
-    <li><a href="News/2026-11-29/255402-255402.md"><b>"ෂී ජින්පින් චින්තනය - චීනයෙන් ඔබ්බට" සම්මන්ත්‍රණය කොළඹදී - ජනතාව රවටා බලය ලබාගන්න චීනයේ බැහැ..."</b></a> <code>Nov 29, 202607:51 PM</code></li>
   </ul>
 </details>
 

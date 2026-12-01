@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-11-30/255433-255433.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255433/MediaFile_20261130_095231_907.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-01/255458-255458.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255458/MediaFile_20261201_010315_625.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නොවැම්බරයේ කොළඹ උද්ධමනය 9.4%ක් දක්වා ඉහළට</h2>
+<h2>අධිවේගී මාර්ග ව්‍යාපෘති තුනක ඉදිකිරීම් ආරම්භ අද ජනපති ප්‍රධානත්වයෙන්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-01&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-30/255433-255433.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-01/255458-255458.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-30/255440-255440.md"><b>වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගයේ නව කැලණි පාලමේ සිට කොළඹ වරාය දක්වා කොටස හෙට ජනතා අයිතියට</b></a> <code>Nov 30, 202605:29 PM</code></li>
-    <li><a href="News/2026-11-30/255439-255439.md"><b>රාගම දුම්රිය පීලි පැනීම යථා තත්ත්වයට පත් කිරීම තවදුරටත් ප්‍රමාදයි</b></a> <code>Nov 30, 202605:06 PM</code></li>
-    <li><a href="News/2026-11-30/255437-255437.md"><b>නාමල්ගේ ඇප ඉල්ලීම සලකා බැලීම දෙසැම්බර් 02 වැනිදාට කල් යයි</b></a> <code>Nov 30, 202604:12 PM</code></li>
-    <li><a href="News/2026-11-30/255435-255435.md"><b>වැඩිමිලට හිස් ගෑස් සිලින්ඩරයක් අලෙවි කළ වෙළෙන්දෙකුට වැඩ වරදින ලකුණු</b></a> <code>Nov 30, 202603:37 PM</code></li>
-    <li><a href="News/2026-11-30/255431-255431.md"><b>කොළඹ - කොටුවේ පිපිරී ගිය ජල නළයේ පිළිසකර කිරීමේ කටයුතු ආරම්භ කරයි</b></a> <code>Nov 30, 202603:02 PM</code></li>
+    <li><a href="News/2026-12-01/255459-255459.md"><b>එක්කෝ පාර්ලිමේන්තුව විසුරුවා හරින්න වෙයි.. නැත්නම් රට විපක්ෂයට දෙන්න වෙයි - මරික්කාර්</b></a> <code>Dec 01, 202606:38 AM</code></li>
+    <li><a href="News/2026-12-01/255456-255456.md"><b>අද සිට වැසි තත්ත්වයේ වැඩිවීමක්</b></a> <code>Dec 01, 202605:41 AM</code></li>
+    <li><a href="News/2026-11-30/255454-255454.md"><b>සමුද්‍රීය ආරක්ෂාව සහ වරාය මෙහෙයුම් ගැන සාකච්ඡා කිරීමට අමෙරිකානු දූත පිරිසක් මෙරටට</b></a> <code>Nov 30, 202610:34 PM</code></li>
+    <li><a href="News/2026-11-30/255452-255452.md"><b>මිරිස්සේදී සොයාගත් මත්ද්‍රව්‍ය තොගය ඩිංගි බෝට්ටුවට ලබාදුන් ප්‍රධාන යාත්‍රාව සමග පුද්ගලයන් පහක් අත්අඩංගුවට</b></a> <code>Nov 30, 202609:30 PM</code></li>
+    <li><a href="News/2026-11-30/255449-255449.md"><b>කිඹුලාඇළ ප්‍රදේශයේ නිවසකට වෙඩි ප්‍රහාරයක්</b></a> <code>Nov 30, 202609:11 PM</code></li>
   </ul>
 </details>
 

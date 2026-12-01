@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-01/255458-255458.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255458/MediaFile_20261201_010315_625.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-01/255509-255509.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255509/MediaFile_20261201_132848_546.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අධිවේගී මාර්ග ව්‍යාපෘති තුනක ඉදිකිරීම් ආරම්භ අද ජනපති ප්‍රධානත්වයෙන්</h2>
+<h2>වැඩබලන අගවිනිසුරු ලෙස යසන්ත කෝදාගොඩ පත් කෙරේ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-01&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-01/255458-255458.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-01/255509-255509.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-01/255459-255459.md"><b>එක්කෝ පාර්ලිමේන්තුව විසුරුවා හරින්න වෙයි.. නැත්නම් රට විපක්ෂයට දෙන්න වෙයි - මරික්කාර්</b></a> <code>Dec 01, 202606:38 AM</code></li>
-    <li><a href="News/2026-12-01/255456-255456.md"><b>අද සිට වැසි තත්ත්වයේ වැඩිවීමක්</b></a> <code>Dec 01, 202605:41 AM</code></li>
-    <li><a href="News/2026-11-30/255454-255454.md"><b>සමුද්‍රීය ආරක්ෂාව සහ වරාය මෙහෙයුම් ගැන සාකච්ඡා කිරීමට අමෙරිකානු දූත පිරිසක් මෙරටට</b></a> <code>Nov 30, 202610:34 PM</code></li>
-    <li><a href="News/2026-11-30/255452-255452.md"><b>මිරිස්සේදී සොයාගත් මත්ද්‍රව්‍ය තොගය ඩිංගි බෝට්ටුවට ලබාදුන් ප්‍රධාන යාත්‍රාව සමග පුද්ගලයන් පහක් අත්අඩංගුවට</b></a> <code>Nov 30, 202609:30 PM</code></li>
-    <li><a href="News/2026-11-30/255449-255449.md"><b>කිඹුලාඇළ ප්‍රදේශයේ නිවසකට වෙඩි ප්‍රහාරයක්</b></a> <code>Nov 30, 202609:11 PM</code></li>
+    <li><a href="News/2026-12-01/255513-255513.md"><b>නියෝජ්‍ය පොලිස්පති නාලක සිල්වාගෙන් ශ්‍රේෂ්ඨාධිකරණයට පෙත්සමක්</b></a> <code>Dec 01, 202610:11 PM</code></li>
+    <li><a href="News/2026-12-01/255512-255512.md"><b>මෙම වසරට අදාළ සුරාබදු දෙපාර්තමේන්තුවේ ආදායම් ඉලක්ක කලින්ම සපුරයි</b></a> <code>Dec 01, 202608:10 PM</code></li>
+    <li><a href="News/2026-12-01/255511-255511.md"><b>අයිස් මත්ද්‍රව්‍ය සමගින් සිව්දෙනෙකු වෙරළාරක්ෂක නිලධාරීන් භාරයට</b></a> <code>Dec 01, 202607:22 PM</code></li>
+    <li><a href="News/2026-12-01/255508-41-INTERPOL.md"><b>විදේශගතව සැඟව සිටින ශ්‍රී ලාංකික අපරාධකරුවන් 41ක් අල්ලා ගැනීමට INTERPOL සහාය</b></a> <code>Dec 01, 202606:43 PM</code></li>
+    <li><a href="News/2026-12-01/255507-ADB-200.md"><b>ADBයෙන් අමෙරිකානු ඩොලර් මිලියන 200ක ණයක්</b></a> <code>Dec 01, 202606:39 PM</code></li>
   </ul>
 </details>
 

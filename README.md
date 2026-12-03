@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-02/255551-255551.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255551/MediaFile_20261202_113631_880.webp" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-03/255617-255617.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255617/MediaFile_20261203_150721_343.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මීගමුවේ පාසලක 7 හැවිරිදි දැරියකගේ කොණ්ඩය කැපූ ගුරුවරිය අත්අඩංගුවට</h2>
+<h2>අස්වැසුම ප්‍රතිලාභ ලබන වැඩිහිටියන්ට දැනුම්දීමක්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-02&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-02/255551-255551.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-03/255617-255617.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-02/255559-255559.md"><b>'මෝදර තාරංග'ගේ  ගෝලයන් දෙදෙනෙකු ඇතුළු තුනක් තියුණු ආයුධ සහ අයිස් සමඟ මාට්ටු</b></a> <code>Dec 02, 202607:15 PM</code></li>
-    <li><a href="News/2026-12-02/255558-255558.md"><b>අයවැය අවසන් දවසේ තවත් දැවැන්ත විරෝධයකට වෘත්තීය සමිති සැරසෙයි</b></a> <code>Dec 02, 202606:37 PM</code></li>
-    <li><a href="News/2026-12-02/255557-255557.md"><b>පුත්තලම් මාර්ගයේ දුම්රිය ධාවනය යථා තත්ත්වයට</b></a> <code>Dec 02, 202606:25 PM</code></li>
-    <li><a href="News/2026-12-02/255556-255556.md"><b>පාසල් සිසුවෙකු බ්‍රාහ්මණගම මහඇළට තල්ලු කරලා -  13 හැවිරිදි සිසුවා සොයා මෙහෙයුම්</b></a> <code>Dec 02, 202606:09 PM</code></li>
-    <li><a href="News/2026-12-02/255555-100.md"><b>වරායේ හිරවුණු මිරිස් බහාලුම් 100ට මොකද වෙන්නේ ?  -  රජය ගත් අලුත්ම තීරණය</b></a> <code>Dec 02, 202605:49 PM</code></li>
+    <li><a href="News/2026-12-03/255620-255620.md"><b>හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ අත්අඩංගුවට ගත් සිද්ධියේ සම්පූර්ණ විස්තරය</b></a> <code>Dec 03, 202610:00 PM</code></li>
+    <li><a href="News/2026-12-03/255619-255619.md"><b>යාන්ඔය ජලාශයේ වාන් දොරටු තුනක් විවෘත කරයි</b></a> <code>Dec 03, 202609:45 PM</code></li>
+    <li><a href="News/2026-12-03/255618-GLEC.md"><b>"ශ්‍රී ලාංකිකයින්ට ගෝලීය වෙළෙඳපොළ තුළ වැඩි ඉඩක් වෙන්කර දීම 'GLEC' අභිලාෂයයි" - දිලිත්</b></a> <code>Dec 03, 202608:50 PM</code></li>
+    <li><a href="News/2026-12-03/255616-255616.md"><b>මාදම්පේ වෙඩිතැබීමක්</b></a> <code>Dec 03, 202607:49 PM</code></li>
+    <li><a href="News/2026-12-03/255615-255615.md"><b>රතුගල ආදිවාසී ගම්මානයේ පවුල් රැසකට අස්වැසුම නෑ</b></a> <code>Dec 03, 202607:09 PM</code></li>
   </ul>
 </details>
 

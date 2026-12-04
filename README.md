@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-04/255645-2027-NSO.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255645/MediaFile_20261204_074759_342.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/255668-255668.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255668/MediaFile_20261204_131729_099.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2027 මුල් කාර්තුවේදී අඛණ්ඩ විදුලි සැපයුමක් - NSO තහවුරු කරයි</h2>
+<h2>කෘෂිකර්ම, පශු සම්පත්, ඉඩම් සහ වාරිමාර්ග  අමාත්‍යාංශයේ වැය ශීර්ෂ  පාර්ලිමේන්තුවේදී සම්මතයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/255645-2027-NSO.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/255668-255668.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/255651-255651.md"><b>මාධ්‍යවේදී කීත් නොයාර් පැහැරගැනීමේ සිද්ධියට අදාළව අමල් කරුණාසේකර ගොනු කළ පෙත්සම නිෂ්ප්‍රභ කෙරේ</b></a> <code>Dec 04, 202602:26 PM</code></li>
-    <li><a href="News/2026-12-04/255650-255650.md"><b>අඩුපීඩන කලාපය දකුණු වෙරළට ආසන්නයෙන් බටහිර දෙසට</b></a> <code>Dec 04, 202602:18 PM</code></li>
-    <li><a href="News/2026-12-04/255649-255649.md"><b>හෙරොයින් හා අයිස් පානය කර රිය පැදවූ බස් රියදුරෙකු කොටුවෙයි</b></a> <code>Dec 04, 202602:13 PM</code></li>
-    <li><a href="News/2026-12-04/255646-255646.md"><b>විශ්‍රාමික අඩවි වන නිලධාරියෙකු අල්ලස් කොමිසමෙන් අත්අඩංගුවට</b></a> <code>Dec 04, 202601:52 PM</code></li>
-    <li><a href="News/2026-12-04/255644-5-STF.md"><b>නීතිවිරෝධීව ගෙන ආ ඇපල් දුරකථන සහ ලැප්ටොප් තොගයක් සමඟ 5ක් STF දැලේ</b></a> <code>Dec 04, 202612:58 PM</code></li>
+    <li><a href="News/2026-12-04/255676-255676.md"><b>පරිසර යුක්ති කේන්ද්‍රය ඉදිරිපත් කළ පෙත්සමකට කරුණු දන්වන ලෙස පාර්ශ්ව කිහිපයකට නොතීසි</b></a> <code>Dec 04, 202610:20 PM</code></li>
+    <li><a href="News/2026-12-04/255675-255675.md"><b>බේරුවල නිවසක ඇති වූ ගින්නකින් ආබාධිත කාන්තාවක් ජීවිතක්ෂයට</b></a> <code>Dec 04, 202609:46 PM</code></li>
+    <li><a href="News/2026-12-04/255673-255673.md"><b>කිරින්ද ධීවර වරාය සංවර්ධනය කිරීමට සැලසුම්</b></a> <code>Dec 04, 202609:14 PM</code></li>
+    <li><a href="News/2026-12-04/255672-255672.md"><b> මත් ජාවාරමට සම්බන්ධ සැකකරුවෙකු සොයන්න පොලීසිය මහජන සහය පතයි</b></a> <code>Dec 04, 202609:03 PM</code></li>
+    <li><a href="News/2026-12-04/255671-255671.md"><b>කඩුවෙල පුරපතිට පහරදුන් සැකකාරියගේ මානසික වෛද්‍ය වාර්තාවක් ගන්නැයි නියෝග </b></a> <code>Dec 04, 202607:57 PM</code></li>
   </ul>
 </details>
 

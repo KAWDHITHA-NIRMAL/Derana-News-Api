@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-03/255617-255617.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255617/MediaFile_20261203_150721_343.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/255645-2027-NSO.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255645/MediaFile_20261204_074759_342.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අස්වැසුම ප්‍රතිලාභ ලබන වැඩිහිටියන්ට දැනුම්දීමක්</h2>
+<h2>2027 මුල් කාර්තුවේදී අඛණ්ඩ විදුලි සැපයුමක් - NSO තහවුරු කරයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-03/255617-255617.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/255645-2027-NSO.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-03/255620-255620.md"><b>හිටපු පාර්ලිමේන්තු මන්ත්‍රී බුද්ධික පතිරණ අත්අඩංගුවට ගත් සිද්ධියේ සම්පූර්ණ විස්තරය</b></a> <code>Dec 03, 202610:00 PM</code></li>
-    <li><a href="News/2026-12-03/255619-255619.md"><b>යාන්ඔය ජලාශයේ වාන් දොරටු තුනක් විවෘත කරයි</b></a> <code>Dec 03, 202609:45 PM</code></li>
-    <li><a href="News/2026-12-03/255618-GLEC.md"><b>"ශ්‍රී ලාංකිකයින්ට ගෝලීය වෙළෙඳපොළ තුළ වැඩි ඉඩක් වෙන්කර දීම 'GLEC' අභිලාෂයයි" - දිලිත්</b></a> <code>Dec 03, 202608:50 PM</code></li>
-    <li><a href="News/2026-12-03/255616-255616.md"><b>මාදම්පේ වෙඩිතැබීමක්</b></a> <code>Dec 03, 202607:49 PM</code></li>
-    <li><a href="News/2026-12-03/255615-255615.md"><b>රතුගල ආදිවාසී ගම්මානයේ පවුල් රැසකට අස්වැසුම නෑ</b></a> <code>Dec 03, 202607:09 PM</code></li>
+    <li><a href="News/2026-12-04/255651-255651.md"><b>මාධ්‍යවේදී කීත් නොයාර් පැහැරගැනීමේ සිද්ධියට අදාළව අමල් කරුණාසේකර ගොනු කළ පෙත්සම නිෂ්ප්‍රභ කෙරේ</b></a> <code>Dec 04, 202602:26 PM</code></li>
+    <li><a href="News/2026-12-04/255650-255650.md"><b>අඩුපීඩන කලාපය දකුණු වෙරළට ආසන්නයෙන් බටහිර දෙසට</b></a> <code>Dec 04, 202602:18 PM</code></li>
+    <li><a href="News/2026-12-04/255649-255649.md"><b>හෙරොයින් හා අයිස් පානය කර රිය පැදවූ බස් රියදුරෙකු කොටුවෙයි</b></a> <code>Dec 04, 202602:13 PM</code></li>
+    <li><a href="News/2026-12-04/255646-255646.md"><b>විශ්‍රාමික අඩවි වන නිලධාරියෙකු අල්ලස් කොමිසමෙන් අත්අඩංගුවට</b></a> <code>Dec 04, 202601:52 PM</code></li>
+    <li><a href="News/2026-12-04/255644-5-STF.md"><b>නීතිවිරෝධීව ගෙන ආ ඇපල් දුරකථන සහ ලැප්ටොප් තොගයක් සමඟ 5ක් STF දැලේ</b></a> <code>Dec 04, 202612:58 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-04/255668-255668.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255668/MediaFile_20261204_131729_099.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/255690-255690.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255690/MediaFile_20261205_052550_969.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කෘෂිකර්ම, පශු සම්පත්, ඉඩම් සහ වාරිමාර්ග  අමාත්‍යාංශයේ වැය ශීර්ෂ  පාර්ලිමේන්තුවේදී සම්මතයි</h2>
+<h2>දෙසැම්බර් මාසයේත්  ලිට්‍රෝ ගෑස් මිලේ වෙනසක් නෑ</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/255668-255668.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/255690-255690.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/255676-255676.md"><b>පරිසර යුක්ති කේන්ද්‍රය ඉදිරිපත් කළ පෙත්සමකට කරුණු දන්වන ලෙස පාර්ශ්ව කිහිපයකට නොතීසි</b></a> <code>Dec 04, 202610:20 PM</code></li>
-    <li><a href="News/2026-12-04/255675-255675.md"><b>බේරුවල නිවසක ඇති වූ ගින්නකින් ආබාධිත කාන්තාවක් ජීවිතක්ෂයට</b></a> <code>Dec 04, 202609:46 PM</code></li>
-    <li><a href="News/2026-12-04/255673-255673.md"><b>කිරින්ද ධීවර වරාය සංවර්ධනය කිරීමට සැලසුම්</b></a> <code>Dec 04, 202609:14 PM</code></li>
-    <li><a href="News/2026-12-04/255672-255672.md"><b> මත් ජාවාරමට සම්බන්ධ සැකකරුවෙකු සොයන්න පොලීසිය මහජන සහය පතයි</b></a> <code>Dec 04, 202609:03 PM</code></li>
-    <li><a href="News/2026-12-04/255671-255671.md"><b>කඩුවෙල පුරපතිට පහරදුන් සැකකාරියගේ මානසික වෛද්‍ය වාර්තාවක් ගන්නැයි නියෝග </b></a> <code>Dec 04, 202607:57 PM</code></li>
+    <li><a href="News/2026-12-05/255694-Zero-Plastic-Movement-Awards-2026-Ada-Derana-Educa.md"><b>Zero Plastic Movement Awards 2026 සම්මාන උළෙලේදී Ada Derana Education විශේෂ සම්මානයකින් පිදුම් ලබයි</b></a> <code>Dec 05, 202601:14 PM</code></li>
+    <li><a href="News/2026-12-05/255693-255693.md"><b>නිරායුධ සෙබළුන් 13ක් මරාදැමූ නිඩාල් හසන්ට අද මරණ දඬුවම</b></a> <code>Dec 05, 202612:41 PM</code></li>
+    <li><a href="News/2026-12-05/255692-255692.md"><b>භූගත බංකරයේ වළ දැමූ කුඩු පැකට් ඇල්ලූ හැටි - කැලණියේ වැටලීම ගැන තවත් කරුණු</b></a> <code>Dec 05, 202611:36 AM</code></li>
+    <li><a href="News/2026-12-05/255691-3-1218-7.md"><b>දෙසැම්බර් මුල් දින 3ට ඩෙංගු රෝගීන් 1,218ක් - එළැඹෙන 7වැනිදා සිට විශේෂ ඩෙංගු මර්දන වැඩසටහනක්</b></a> <code>Dec 05, 202611:11 AM</code></li>
+    <li><a href="News/2026-12-05/255689-255689.md"><b>ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත්කෙරේ</b></a> <code>Dec 05, 202610:22 AM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-05/255690-255690.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255690/MediaFile_20261205_052550_969.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/255712-255712.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255712/MediaFile_20261205_155500_438.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දෙසැම්බර් මාසයේත්  ලිට්‍රෝ ගෑස් මිලේ වෙනසක් නෑ</h2>
+<h2>එළියකන්ද ප්‍රදේශයේ වෙඩි තැබීමට පැමිණි වෙඩික්කරු සහ තවත් අයෙක් අත්අඩංගුවට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-05/255690-255690.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/255712-255712.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-05/255694-Zero-Plastic-Movement-Awards-2026-Ada-Derana-Educa.md"><b>Zero Plastic Movement Awards 2026 සම්මාන උළෙලේදී Ada Derana Education විශේෂ සම්මානයකින් පිදුම් ලබයි</b></a> <code>Dec 05, 202601:14 PM</code></li>
-    <li><a href="News/2026-12-05/255693-255693.md"><b>නිරායුධ සෙබළුන් 13ක් මරාදැමූ නිඩාල් හසන්ට අද මරණ දඬුවම</b></a> <code>Dec 05, 202612:41 PM</code></li>
-    <li><a href="News/2026-12-05/255692-255692.md"><b>භූගත බංකරයේ වළ දැමූ කුඩු පැකට් ඇල්ලූ හැටි - කැලණියේ වැටලීම ගැන තවත් කරුණු</b></a> <code>Dec 05, 202611:36 AM</code></li>
-    <li><a href="News/2026-12-05/255691-3-1218-7.md"><b>දෙසැම්බර් මුල් දින 3ට ඩෙංගු රෝගීන් 1,218ක් - එළැඹෙන 7වැනිදා සිට විශේෂ ඩෙංගු මර්දන වැඩසටහනක්</b></a> <code>Dec 05, 202611:11 AM</code></li>
-    <li><a href="News/2026-12-05/255689-255689.md"><b>ශ්‍රී ලංකා කාන්තා ක්‍රිකට් නව නායිකාව ලෙස හර්ෂිතා සමරවික්‍රම පත්කෙරේ</b></a> <code>Dec 05, 202610:22 AM</code></li>
+    <li><a href="News/2026-12-05/255715-255715.md"><b> විමර්ශන නිලධාරීන්ගේ ඇස් උඩ ගිය කැලණිය නිවසකින් හමුවූ කුඩු බංකරේ සම්පූර්ණ කතාව මෙන්න</b></a> <code>Dec 05, 202609:59 PM</code></li>
+    <li><a href="News/2026-12-05/255713-255713.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පත  සංශෝධන සහිතව සම්මත කෙරේ</b></a> <code>Dec 05, 202609:30 PM</code></li>
+    <li><a href="News/2026-12-05/255711-255711.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් සිවරාසා හෙට දිවයිනට</b></a> <code>Dec 05, 202608:13 PM</code></li>
+    <li><a href="News/2026-12-05/255710-255710.md"><b>අර්ච්චුනාගේ ඉල්ලා අස්වීමෙන් මන්ත්‍රී ධුරයක් පුරප්පාඩු වූ බව මැතිවරණ කොමිසමට දන්වයි</b></a> <code>Dec 05, 202607:52 PM</code></li>
+    <li><a href="News/2026-12-05/255709-255709.md"><b>මාතර එළියකන්ද ප්‍රදේශයේ වෙඩි තැබීමකින් අයෙකු මරුට</b></a> <code>Dec 05, 202606:45 PM</code></li>
   </ul>
 </details>
 

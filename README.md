@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-06/255723-255723.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255723/MediaFile_20261206_025938_170.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/255758-255758.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255758/MediaFile_20261206_120741_736.webp" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අඟුණකොළපැලැස්ස බන්ධනාගාරයේ රැඳවියන් 5 දෙනෙකු පලායයි</h2>
+<h2>නුවරඑළිය දිස්ත්‍රික්කයේ ප්‍රදේශ 3කට නායයෑම් රතු නිවේදන</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/255723-255723.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/255758-255758.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-06/255721-255721.md"><b>උත්සව සමයේ සංගීත සංදර්ශන සහ සැණකෙළි සඳහා පොලිසියෙන් මාර්ගෝපදේශ මාලාවක්</b></a> <code>Dec 06, 202607:57 AM</code></li>
-    <li><a href="News/2026-12-06/255720-255720.md"><b>කුවේට් සිට පිටුවහල් කළ මෙරට කාන්තාවන් 40ක් කටුනායකට</b></a> <code>Dec 06, 202607:08 AM</code></li>
-    <li><a href="News/2026-12-06/255719-255719.md"><b>අඩු පීඩන කලාපය දකුණු වෙරළට  ආසන්නයෙන් බටහිර දෙසට</b></a> <code>Dec 06, 202606:47 AM</code></li>
-    <li><a href="News/2026-12-06/255718-255718.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් සිවරාසා අද දිවයිනට</b></a> <code>Dec 06, 202606:33 AM</code></li>
-    <li><a href="News/2026-12-05/255717-255717.md"><b>රාජාංගන ජලාශයේ වාන් දොරටු 10ක් විවෘත වෙයි - කලා ඔය දෙපස පදිංචි ජනතාවටත් දැනුම්දීමක්</b></a> <code>Dec 05, 202611:37 PM</code></li>
+    <li><a href="News/2026-12-06/255757-21-20.md"><b>ප්‍රධාන ජලාශ 21ක් සහ මධ්‍ය පරිමාණ ජලාශ 20කට අධික සංඛ්‍යාවක් වාන් දමයි</b></a> <code>Dec 06, 202604:53 PM</code></li>
+    <li><a href="News/2026-12-06/255756-255756.md"><b>අධිභාරය ඉවත් වුණොත් වාහන මිල අඩු වෙයිද?</b></a> <code>Dec 06, 202604:48 PM</code></li>
+    <li><a href="News/2026-12-06/255754-100.md"><b>අඩු පීඩන කලාපය හෙට පීඩන අවපාතයක් දක්වා - ප්‍රදේශ රැසකට මි.මී 100ට වැඩි වැසි</b></a> <code>Dec 06, 202604:28 PM</code></li>
+    <li><a href="News/2026-12-06/255751-255751.md"><b>මුන්දෙනි ආරු ආශ්‍රිත පහත් බිම් ප්‍රදේශවලට ගංවතුර අවදානමක්</b></a> <code>Dec 06, 202603:50 PM</code></li>
+    <li><a href="News/2026-12-06/255748-255748.md"><b>නි.ඇමති රුවන් කොඩිතුවක්කුට අපහාසාත්මක වන පුවරු එල්ලීම ගැන පොලීසියට පැමිණිල්ලක්</b></a> <code>Dec 06, 202603:09 PM</code></li>
   </ul>
 </details>
 

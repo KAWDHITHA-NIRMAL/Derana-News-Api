@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-05/255712-255712.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255712/MediaFile_20261205_155500_438.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/255723-255723.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255723/MediaFile_20261206_025938_170.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>එළියකන්ද ප්‍රදේශයේ වෙඩි තැබීමට පැමිණි වෙඩික්කරු සහ තවත් අයෙක් අත්අඩංගුවට</h2>
+<h2>අඟුණකොළපැලැස්ස බන්ධනාගාරයේ රැඳවියන් 5 දෙනෙකු පලායයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-05/255712-255712.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/255723-255723.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-06/255721-255721.md"><b>උත්සව සමයේ සංගීත සංදර්ශන සහ සැණකෙළි සඳහා පොලිසියෙන් මාර්ගෝපදේශ මාලාවක්</b></a> <code>Dec 06, 202607:57 AM</code></li>
+    <li><a href="News/2026-12-06/255720-255720.md"><b>කුවේට් සිට පිටුවහල් කළ මෙරට කාන්තාවන් 40ක් කටුනායකට</b></a> <code>Dec 06, 202607:08 AM</code></li>
+    <li><a href="News/2026-12-06/255719-255719.md"><b>අඩු පීඩන කලාපය දකුණු වෙරළට  ආසන්නයෙන් බටහිර දෙසට</b></a> <code>Dec 06, 202606:47 AM</code></li>
+    <li><a href="News/2026-12-06/255718-255718.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් සිවරාසා අද දිවයිනට</b></a> <code>Dec 06, 202606:33 AM</code></li>
     <li><a href="News/2026-12-05/255717-255717.md"><b>රාජාංගන ජලාශයේ වාන් දොරටු 10ක් විවෘත වෙයි - කලා ඔය දෙපස පදිංචි ජනතාවටත් දැනුම්දීමක්</b></a> <code>Dec 05, 202611:37 PM</code></li>
-    <li><a href="News/2026-12-05/255716-255716.md"><b>කොටුව සහ මරදාන අතරදී පීලි පැන්න දුම්රිය එන්ජිම පීලිගත කෙරේ</b></a> <code>Dec 05, 202610:12 PM</code></li>
-    <li><a href="News/2026-12-05/255715-255715.md"><b> විමර්ශන නිලධාරීන්ගේ ඇස් උඩ ගිය කැලණිය නිවසකින් හමුවූ කුඩු බංකරේ සම්පූර්ණ කතාව මෙන්න</b></a> <code>Dec 05, 202609:59 PM</code></li>
-    <li><a href="News/2026-12-05/255713-255713.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පත  සංශෝධන සහිතව සම්මත කෙරේ</b></a> <code>Dec 05, 202609:30 PM</code></li>
-    <li><a href="News/2026-12-05/255711-255711.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් සිවරාසා හෙට දිවයිනට</b></a> <code>Dec 05, 202608:13 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-06/255768-2027.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255768/MediaFile_20261206_150157_281.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/255772-255772.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255772/MediaFile_20261207_010050_371.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2027 පළමු කාර්තුවේ විදුලි ගාස්තු සංශෝධන යෝජනා ඉදිරි දෙසතිය තුළ</h2>
+<h2>මහනුවර - මහියංගනය 18 වංගුව මාර්ගය සම්පූර්ණයෙන් වැසේ</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/255768-2027.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/255772-255772.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-06/255769-125-15.md"><b>රුමේෂ් තරංගට මිලියන 125ක මූල්‍ය ත්‍යාගයක් - දකුණු ආසියානු රන් පදක්කමකට මිලියන 15ක් - ඇමතිගෙන් පොරොන්දුවක්</b></a> <code>Dec 06, 202610:01 PM</code></li>
-    <li><a href="News/2026-12-06/255767-255767.md"><b>මුහුදුබත් වීම ගිය ධීවර යාත්‍රාවක සිටි ධීවරයින් තිදෙනෙකුව නාවික හමුදාවෙන් බේරාගනී</b></a> <code>Dec 06, 202608:29 PM</code></li>
-    <li><a href="News/2026-12-06/255766-255766.md"><b>50 වන ජාතික මහා ක්‍රීඩා උළෙලෙහි සමාප්ති උත්සවයට ජනපති එක්වෙයි  </b></a> <code>Dec 06, 202608:07 PM</code></li>
+    <li><a href="News/2026-12-07/255771-255771.md"><b>අඩු පීඩන කලාපය අද පීඩන අවපාතයක් දක්වා වර්ධනය වීමේ ලකුණු</b></a> <code>Dec 07, 202605:52 AM</code></li>
     <li><a href="News/2026-12-06/255765-255765.md"><b> නිල්වලා ගංඟා ද්‍රෝණිය ආශ්‍රිත ප්‍රදේශ කිහිපයකට ගංවතුර අවදානමක්</b></a> <code>Dec 06, 202607:25 PM</code></li>
     <li><a href="News/2026-12-06/255764-255764.md"><b>මහවැලි ගඟ ආශ්‍රිත පහත් බිම්වලට ගංවතුර අවදානමක් — සෝමාවතිය වන්දනාවේ යන බැතිමතුන්ට විශේෂ අනතුරු ඇඟවීමක්</b></a> <code>Dec 06, 202607:13 PM</code></li>
+    <li><a href="News/2026-12-06/255758-255758.md"><b>නුවරඑළිය දිස්ත්‍රික්කයේ ප්‍රදේශ 3කට නායයෑම් රතු නිවේදන</b></a> <code>Dec 06, 202605:35 PM</code></li>
+    <li><a href="News/2026-12-07/255774-255774.md"><b>ප්‍රතිසංස්කරණය කරමින් තිබූ ඓතිහාසික  දීඝවාපී මහා චෛත්‍යයේ කොටසක් කඩා වැටෙයි</b></a> <code>Dec 07, 202606:56 AM</code></li>
   </ul>
 </details>
 

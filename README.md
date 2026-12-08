@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-08/255829-255829.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255829/MediaFile_20261208_001244_803.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/255865-255865.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255865/MediaFile_20261208_101806_474.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>සා.පෙළ විභාගය අදින් ඇරඹේ</h2>
+<h2>රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය දේශපාලන කල්ලියක් - ඇමති නලින්ද</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/255829-255829.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/255865-255865.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-07/255820-255820.md"><b>ඉඟිනිමිටිය ජලාශයේ වාන් දොරටු විවෘත කරයි</b></a> <code>Dec 07, 202608:08 PM</code></li>
-    <li><a href="News/2026-12-07/255818-255818.md"><b>ඉදිරි පැය 48 තුළ දැදුරු ඔය ආශ්‍රිතව සුළු ගංවතුර අවදානමක්</b></a> <code>Dec 07, 202607:34 PM</code></li>
-    <li><a href="News/2026-12-07/255816-255816.md"><b>යාන්ඔය, දැදුරු ඔය සහ නාච්චාදූව ජලාශවල වාන් දොරටු විවෘත කෙරේ - පහළ ප්‍රදේශවල ජනතාවට අනතුරු ඇඟවීම්</b></a> <code>Dec 07, 202606:34 PM</code></li>
-    <li><a href="News/2026-12-07/255805-255805.md"><b>ප්‍රධාන ජලාශ 27ක වාන් දොරටු විවෘතයි-ගංගා ද්‍රෝණි කිහිපයක පහත්බිම් යටවීමේ අවදානමක්!</b></a> <code>Dec 07, 202604:37 PM</code></li>
-    <li><a href="News/2026-12-07/255804-255804.md"><b>ඇළහැර අමුණේ තාවකාලික බැම්මට හානි -  ප්‍රදේශ කිහිපයකට ගංවතුර අනතුරු ඇඟවීම්</b></a> <code>Dec 07, 202604:28 PM</code></li>
+    <li><a href="News/2026-12-08/255863-255863.md"><b>මුන්දෙනි ආරු ද්‍රෝණියේ ගංවතුර අනතුරු ඇඟවීම දීර්ඝ කෙරේ</b></a> <code>Dec 08, 202603:16 PM</code></li>
+    <li><a href="News/2026-12-08/255858-255858.md"><b>ප්‍රදේශ රැසකට නායයෑම් පූර්ව අනතුරු ඇඟවීම් - දිස්ත්‍රික්ක 3කට රතු නිවේදන</b></a> <code>Dec 08, 202602:31 PM</code></li>
+    <li><a href="News/2026-12-08/255857-255857.md"><b>මල්වතු ඔය ද්‍රෝණියේ සුළු ගංවතුර අවදානමක්</b></a> <code>Dec 08, 202602:13 PM</code></li>
+    <li><a href="News/2026-12-08/255853-255853.md"><b> කොළඹ - අනුරාධපුර 57 මාර්ගය පාදෙණියෙන් තාවකාලිකව වැසේ</b></a> <code>Dec 08, 202601:13 PM</code></li>
+    <li><a href="News/2026-12-08/255851-255851.md"><b>තද වැසි පිළිබඳ කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>Dec 08, 202612:25 PM</code></li>
   </ul>
 </details>
 

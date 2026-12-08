@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-08/255865-255865.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255865/MediaFile_20261208_101806_474.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/255885-255885.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255885/MediaFile_20261208_170455_594.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය දේශපාලන කල්ලියක් - ඇමති නලින්ද</h2>
+<h2>'කානි' සුළි කුණාටුව හෙට ප්‍රබල සුළි කුණාටුවක් වෙයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/255865-255865.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/255885-255885.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-08/255863-255863.md"><b>මුන්දෙනි ආරු ද්‍රෝණියේ ගංවතුර අනතුරු ඇඟවීම දීර්ඝ කෙරේ</b></a> <code>Dec 08, 202603:16 PM</code></li>
-    <li><a href="News/2026-12-08/255858-255858.md"><b>ප්‍රදේශ රැසකට නායයෑම් පූර්ව අනතුරු ඇඟවීම් - දිස්ත්‍රික්ක 3කට රතු නිවේදන</b></a> <code>Dec 08, 202602:31 PM</code></li>
-    <li><a href="News/2026-12-08/255857-255857.md"><b>මල්වතු ඔය ද්‍රෝණියේ සුළු ගංවතුර අවදානමක්</b></a> <code>Dec 08, 202602:13 PM</code></li>
-    <li><a href="News/2026-12-08/255853-255853.md"><b> කොළඹ - අනුරාධපුර 57 මාර්ගය පාදෙණියෙන් තාවකාලිකව වැසේ</b></a> <code>Dec 08, 202601:13 PM</code></li>
-    <li><a href="News/2026-12-08/255851-255851.md"><b>තද වැසි පිළිබඳ කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>Dec 08, 202612:25 PM</code></li>
+    <li><a href="News/2026-12-08/255879-255879.md"><b>මහකනදරාව ඔය පිටාර ගැලීමෙන් හානි වූ මාර්ගයේ ආරක්ෂාවට යුද හමුදාව යොදවයි</b></a> <code>Dec 08, 202607:52 PM</code></li>
+    <li><a href="News/2026-12-08/255877-255877.md"><b>අඹන් ගඟ ආශ්‍රිත පහත්බිම් අවට ගංවතුර අවදානම තවත් ඉහළට</b></a> <code>Dec 08, 202607:33 PM</code></li>
+    <li><a href="News/2026-12-08/255873-255873.md"><b>හෙට සහ අනිද්දා සා. පෙළ නොපැවැත්වීමට තීරණයක්</b></a> <code>Dec 08, 202605:54 PM</code></li>
+    <li><a href="News/2026-12-08/255869-255869.md"><b>ඉදිරි පැය 48 තුළ මහවැලි ගඟ ආශ්‍රිත පහත්බිම් ප්‍රදේශවලට මහ ගංවතුර තත්ත්වයක්</b></a> <code>Dec 08, 202605:08 PM</code></li>
+    <li><a href="News/2026-12-08/255867-8-51500.md"><b>දැදුරු ඔය ජලාශයේ වාන් දොරටු 8ක් විවෘතයි -තත්පරයට ඝන අඩි 51,500ක ජල ධාරිතාවක් මුදා හැරේ</b></a> <code>Dec 08, 202604:51 PM</code></li>
   </ul>
 </details>
 

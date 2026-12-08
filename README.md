@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-07/255801-255801.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255801/MediaFile_20261207_100919_808.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/255829-255829.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255829/MediaFile_20261208_001244_803.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පීඩන අවපාතය ඉදිරි පැය 24 තුළ ගැඹුරු පීඩන අවපාතයක් දක්වා...</h2>
+<h2>සා.පෙළ විභාගය අදින් ඇරඹේ</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-07/255801-255801.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/255829-255829.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,10 +42,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-07/255820-255820.md"><b>ඉඟිනිමිටිය ජලාශයේ වාන් දොරටු විවෘත කරයි</b></a> <code>Dec 07, 202608:08 PM</code></li>
+    <li><a href="News/2026-12-07/255818-255818.md"><b>ඉදිරි පැය 48 තුළ දැදුරු ඔය ආශ්‍රිතව සුළු ගංවතුර අවදානමක්</b></a> <code>Dec 07, 202607:34 PM</code></li>
+    <li><a href="News/2026-12-07/255816-255816.md"><b>යාන්ඔය, දැදුරු ඔය සහ නාච්චාදූව ජලාශවල වාන් දොරටු විවෘත කෙරේ - පහළ ප්‍රදේශවල ජනතාවට අනතුරු ඇඟවීම්</b></a> <code>Dec 07, 202606:34 PM</code></li>
     <li><a href="News/2026-12-07/255805-255805.md"><b>ප්‍රධාන ජලාශ 27ක වාන් දොරටු විවෘතයි-ගංගා ද්‍රෝණි කිහිපයක පහත්බිම් යටවීමේ අවදානමක්!</b></a> <code>Dec 07, 202604:37 PM</code></li>
-    <li><a href="News/2026-12-07/255803-300km-100.md"><b>පීඩන අවපාතය හම්බන්තොටට 300km ක් දුරින්  - තවදුරටත් මි.මී 100ට වැඩි වැසි</b></a> <code>Dec 07, 202604:12 PM</code></li>
-    <li><a href="News/2026-12-07/255800-1892-11-1572.md"><b>ආපදා සහන සැලසීමට රු. මි. 1,892ක ප්‍රතිපාදන දිස්ත්‍රික් ලේකම්වරුන්ට නිකුත් කෙරේ –දිස්ත්‍රික් 11ක පුද්ගලයින් 1,572ක් පීඩාවට -</b></a> <code>Dec 07, 202603:23 PM</code></li>
-    <li><a href="News/2026-12-07/255790-255790.md"><b>දිස්ත්‍රික්ක තුනකට නායයෑම් රතු නිවේදන</b></a> <code>Dec 07, 202601:30 PM</code></li>
     <li><a href="News/2026-12-07/255804-255804.md"><b>ඇළහැර අමුණේ තාවකාලික බැම්මට හානි -  ප්‍රදේශ කිහිපයකට ගංවතුර අනතුරු ඇඟවීම්</b></a> <code>Dec 07, 202604:28 PM</code></li>
   </ul>
 </details>

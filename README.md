@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-09/255906-255906.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255906/MediaFile_20261209_060708_155.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-09/255936-Infosys.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255936/MediaFile_20261209_162846_858.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>'කානි' අද තවත් ප්‍රබල වෙයි - මුහුද ඉතා රළු විය හැකි බවට කාලගුණයෙන් තවත් රතු නිවේදනයක්</h2>
+<h2>ශ්‍රී ලංකා ඩිජිටල් හැඳුනුම්පත් වැඩසටහන සඳහා 'Infosys' සමග ප්‍රධාන පද්ධති ඒකාබද්ධ කිරීමේ  ගිවිසුමට අත්සන් තැබේ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-09/255906-255906.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-09/255936-Infosys.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-09/255931-40560.md"><b>අයහපත් කාලගුණයෙන් පුද්ගලයින් 40,560ක් පීඩාවට</b></a> <code>Dec 09, 202607:23 PM</code></li>
+    <li><a href="News/2026-12-09/255915-255915.md"><b>කොස්දණ්ඩ පාලම කැඩී යාමෙන් සිරවී සිටි පවුල් 49ක් යුද හමුදාවෙන් මුදාගැනේ</b></a> <code>Dec 09, 202602:08 PM</code></li>
+    <li><a href="News/2026-12-09/255908-255908.md"><b>නාච්චාදූව ජලාශයේ වාන් දොරටු සියල්ල විවෘතයි-මල්වතු ඔය දෙපස ජනතාවට අවධානයෙන් ඉන්නැයි දැනුම්දීමක්</b></a> <code>Dec 09, 202611:51 AM</code></li>
+    <li><a href="News/2026-12-09/255906-255906.md"><b>'කානි' අද තවත් ප්‍රබල වෙයි - මුහුද ඉතා රළු විය හැකි බවට කාලගුණයෙන් තවත් රතු නිවේදනයක්</b></a> <code>Dec 09, 202611:36 AM</code></li>
     <li><a href="News/2026-12-09/255894-23000.md"><b>අයහපත් කාලගුණයෙන් පුද්ගලයින් 23,000කට අධික පිරිසක් පීඩාවට</b></a> <code>Dec 09, 202607:24 AM</code></li>
-    <li><a href="News/2026-12-09/255892-311.md"><b>මිලිමීටර් 311ක වැඩිම වැස්ස මහනුවර, පන්විලට</b></a> <code>Dec 09, 202606:35 AM</code></li>
-    <li><a href="News/2026-12-09/255891-330.md"><b>කානි සුළි කුණාටුව ගාල්ලට කිලෝමීටර් 330ක් දුරින් - නැවත දැනුම් දෙනතුරු මුහුදු ගමන් එපා</b></a> <code>Dec 09, 202606:27 AM</code></li>
-    <li><a href="News/2026-12-09/255888-255888.md"><b>මධ්‍යම පළාතේ තැන් කිහිපයකට නිකුත් කර තිබූ නායයෑම් රතු නිවේදන දීර්ඝ කෙරේ</b></a> <code>Dec 09, 202605:47 AM</code></li>
-    <li><a href="News/2026-12-09/255909-255909.md"><b>හිටපු ජනපති රනිල් අධිකරණයට</b></a> <code>Dec 09, 202612:17 PM</code></li>
   </ul>
 </details>
 

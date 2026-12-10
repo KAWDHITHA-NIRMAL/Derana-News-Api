@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-09/255936-Infosys.md">
-  <img src="https://media.adaderanasinhala.lk/articles/255936/MediaFile_20261209_162846_858.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-10/255977-255977.md">
+  <img src="https://media.adaderanasinhala.lk/articles/255977/MediaFile_20261210_094011_468.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලංකා ඩිජිටල් හැඳුනුම්පත් වැඩසටහන සඳහා 'Infosys' සමග ප්‍රධාන පද්ධති ඒකාබද්ධ කිරීමේ  ගිවිසුමට අත්සන් තැබේ</h2>
+<h2>වැස්ස නිසා නොපැවැත්වූ සා.පෙළ හෙට සිට සාමාන්‍ය පරිදි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-09/255936-Infosys.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-10/255977-255977.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-09/255931-40560.md"><b>අයහපත් කාලගුණයෙන් පුද්ගලයින් 40,560ක් පීඩාවට</b></a> <code>Dec 09, 202607:23 PM</code></li>
-    <li><a href="News/2026-12-09/255915-255915.md"><b>කොස්දණ්ඩ පාලම කැඩී යාමෙන් සිරවී සිටි පවුල් 49ක් යුද හමුදාවෙන් මුදාගැනේ</b></a> <code>Dec 09, 202602:08 PM</code></li>
-    <li><a href="News/2026-12-09/255908-255908.md"><b>නාච්චාදූව ජලාශයේ වාන් දොරටු සියල්ල විවෘතයි-මල්වතු ඔය දෙපස ජනතාවට අවධානයෙන් ඉන්නැයි දැනුම්දීමක්</b></a> <code>Dec 09, 202611:51 AM</code></li>
-    <li><a href="News/2026-12-09/255906-255906.md"><b>'කානි' අද තවත් ප්‍රබල වෙයි - මුහුද ඉතා රළු විය හැකි බවට කාලගුණයෙන් තවත් රතු නිවේදනයක්</b></a> <code>Dec 09, 202611:36 AM</code></li>
-    <li><a href="News/2026-12-09/255894-23000.md"><b>අයහපත් කාලගුණයෙන් පුද්ගලයින් 23,000කට අධික පිරිසක් පීඩාවට</b></a> <code>Dec 09, 202607:24 AM</code></li>
+    <li><a href="News/2026-12-10/255964-255964.md"><b>කලාඔය පිටාර ගැලීමෙන් තඹුත්තේගම - කලාවැව ප්‍රධාන මාර්ගය කැඩී යයි</b></a> <code>Dec 10, 202611:10 AM</code></li>
+    <li><a href="News/2026-12-10/255960-255960.md"><b>හැටන් - නුවරඑළිය ප්‍රධාන මාර්ගයට පස් කන්දක් කඩා වැටෙයි </b></a> <code>Dec 10, 202610:09 AM</code></li>
+    <li><a href="News/2026-12-10/255946-41000.md"><b>අයහපත් කාලගුණයෙන් බලපෑමට ලක්වූ ගණන 41,000 ඉක්මවයි</b></a> <code>Dec 10, 202606:28 AM</code></li>
+    <li><a href="News/2026-12-10/255945-255945.md"><b>අද සිට වැස්සේ අඩුවක් - දිස්ත්‍රික්ක 8කට විටින් විට වැසි</b></a> <code>Dec 10, 202606:08 AM</code></li>
+    <li><a href="News/2026-12-10/255941-255941.md"><b>'කානි' ඉදිරි පැය 12 තුළ තවත් ප්‍රබල වී දකුණු වෙරළෙන් ඈතට</b></a> <code>Dec 10, 202605:23 AM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-11/256007-YouTube-4.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256007/MediaFile_20261211_030544_711.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-11/256044-TIN.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256044/MediaFile_20261211_154344_662.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>'YouTube' ග්‍රාහකයින් මිලියන 4 පසුකළ මෙරට ප්‍රථම ප්‍රවෘත්ති නාලිකාව බවට  'අද දෙරණ' පත්වෙයි</h2>
+<h2>TIN අංකය අනිවාර්යය කර තිබූ ගැසට් නිවේදනය සංශෝධනය කෙරේ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-11/256007-YouTube-4.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-11/256044-TIN.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-10/255998-78000.md"><b>අයහපත් කාලගුණයෙන් බලපෑමට ලක්වූ ගණන 78,000 ඉක්මවයි</b></a> <code>Dec 10, 202609:32 PM</code></li>
-    <li><a href="News/2026-12-10/255964-255964.md"><b>කලාඔය පිටාර ගැලීමෙන් තඹුත්තේගම - කලාවැව ප්‍රධාන මාර්ගය කැඩී යයි</b></a> <code>Dec 10, 202611:10 AM</code></li>
-    <li><a href="News/2026-12-10/255960-255960.md"><b>හැටන් - නුවරඑළිය ප්‍රධාන මාර්ගයට පස් කන්දක් කඩා වැටෙයි </b></a> <code>Dec 10, 202610:09 AM</code></li>
-    <li><a href="News/2026-12-10/255946-41000.md"><b>අයහපත් කාලගුණයෙන් බලපෑමට ලක්වූ ගණන 41,000 ඉක්මවයි</b></a> <code>Dec 10, 202606:28 AM</code></li>
-    <li><a href="News/2026-12-10/255945-255945.md"><b>අද සිට වැස්සේ අඩුවක් - දිස්ත්‍රික්ක 8කට විටින් විට වැසි</b></a> <code>Dec 10, 202606:08 AM</code></li>
+    <li><a href="News/2026-12-11/256007-YouTube-4.md"><b>'YouTube'ග්‍රාහකයින් මිලියන 4 පසුකළ මෙරට ප්‍රථම සහ එකම ප්‍රවෘත්ති නාලිකාව බවට 'අද දෙරණ' පත්වෙයි</b></a> <code>Dec 11, 202608:33 AM</code></li>
+    <li><a href="News/2026-12-12/256048-256048.md"><b>මුතූර් සහ සේරුවිල ප්‍රාදේශීය ලේකම් කොට්ඨාසවලට ගංවතුර අනතුරු ඇඟවීමේ රතු නිවේදනයක්</b></a> <code>Dec 12, 202612:08 AM</code></li>
+    <li><a href="News/2026-12-11/256046-256046.md"><b>උත්සව සමය වෙනුවෙන් පොලිසියෙන් විශේෂ ආරක්ෂක වැඩපිළිවෙලක්</b></a> <code>Dec 11, 202609:43 PM</code></li>
+    <li><a href="News/2026-12-11/256045-256045.md"><b>වී අලෙවි මණ්ඩලයේ වී මෙට්‍රික් ටොන් ලක්ෂයක්  කුකුළු කර්මාන්තයට ලබාදීමට සැලසුම්</b></a> <code>Dec 11, 202609:19 PM</code></li>
+    <li><a href="News/2026-12-11/256043-256043.md"><b>පානීය ජල ප්‍රමිතියේ කිසිදු ගැටලුවක් නොමැති බව ජාතික ජලසම්පාදන මණ්ඩලය කියයි</b></a> <code>Dec 11, 202608:21 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-11/256044-TIN.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256044/MediaFile_20261211_154344_662.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-12/256072-256072.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256072/MediaFile_20261212_092309_966.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>TIN අංකය අනිවාර්යය කර තිබූ ගැසට් නිවේදනය සංශෝධනය කෙරේ</h2>
+<h2>ජනාධිපතිවරණය සහ මහ මැතිවරණය එකම දිනකදී පැවැත්වීමට යෝජනාවක්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-11/256044-TIN.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-12/256072-256072.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <br>
   <ul>
     <li><a href="News/2026-12-11/256007-YouTube-4.md"><b>'YouTube'ග්‍රාහකයින් මිලියන 4 පසුකළ මෙරට ප්‍රථම සහ එකම ප්‍රවෘත්ති නාලිකාව බවට 'අද දෙරණ' පත්වෙයි</b></a> <code>Dec 11, 202608:33 AM</code></li>
-    <li><a href="News/2026-12-12/256048-256048.md"><b>මුතූර් සහ සේරුවිල ප්‍රාදේශීය ලේකම් කොට්ඨාසවලට ගංවතුර අනතුරු ඇඟවීමේ රතු නිවේදනයක්</b></a> <code>Dec 12, 202612:08 AM</code></li>
-    <li><a href="News/2026-12-11/256046-256046.md"><b>උත්සව සමය වෙනුවෙන් පොලිසියෙන් විශේෂ ආරක්ෂක වැඩපිළිවෙලක්</b></a> <code>Dec 11, 202609:43 PM</code></li>
-    <li><a href="News/2026-12-11/256045-256045.md"><b>වී අලෙවි මණ්ඩලයේ වී මෙට්‍රික් ටොන් ලක්ෂයක්  කුකුළු කර්මාන්තයට ලබාදීමට සැලසුම්</b></a> <code>Dec 11, 202609:19 PM</code></li>
-    <li><a href="News/2026-12-11/256043-256043.md"><b>පානීය ජල ප්‍රමිතියේ කිසිදු ගැටලුවක් නොමැති බව ජාතික ජලසම්පාදන මණ්ඩලය කියයි</b></a> <code>Dec 11, 202608:21 PM</code></li>
+    <li><a href="News/2026-12-12/256070-600.md"><b>සර්බියාවේ කර්මාන්තශාලාවක දැවැන්ත පිපිරීමක් - 600කට අධික පිරිසකට තුවාල</b></a> <code>Dec 12, 202602:35 PM</code></li>
+    <li><a href="News/2026-12-12/256069-256069.md"><b>හම්බන්තොට බහාලුම් හැසිරවීම වැඩි කරන්න නව දොඹකර 22ක්</b></a> <code>Dec 12, 202602:25 PM</code></li>
+    <li><a href="News/2026-12-12/256068-256068.md"><b>ක්ෂුද්‍ර මූල්‍ය සහ ණය නියාමන අධිකාරී පනතට සංශෝධන ලබන වසරේ පෙබරවාරි මාසයේ</b></a> <code>Dec 12, 202602:11 PM</code></li>
+    <li><a href="News/2026-12-12/256067-7-2055.md"><b>''7%ක ආර්ථික වර්ධනයකට එන්න 2055 වෙයි'' - හර්ෂ ද සිල්වා</b></a> <code>Dec 12, 202602:10 PM</code></li>
   </ul>
 </details>
 

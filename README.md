@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-12/256072-256072.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256072/MediaFile_20261212_092309_966.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-13/256084-256084.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256084/MediaFile_20261213_005447_173.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජනාධිපතිවරණය සහ මහ මැතිවරණය එකම දිනකදී පැවැත්වීමට යෝජනාවක්</h2>
+<h2>මහවැලි ගඟේ ගංවතුර ආරක්ෂක බැම්ම බිඳී යයි - ප්‍රදේශයේ පිරිස් ආරක්ෂක ස්ථාන වෙත</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-12/256072-256072.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-13/256084-256084.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <br>
   <ul>
     <li><a href="News/2026-12-11/256007-YouTube-4.md"><b>'YouTube'ග්‍රාහකයින් මිලියන 4 පසුකළ මෙරට ප්‍රථම සහ එකම ප්‍රවෘත්ති නාලිකාව බවට 'අද දෙරණ' පත්වෙයි</b></a> <code>Dec 11, 202608:33 AM</code></li>
-    <li><a href="News/2026-12-12/256070-600.md"><b>සර්බියාවේ කර්මාන්තශාලාවක දැවැන්ත පිපිරීමක් - 600කට අධික පිරිසකට තුවාල</b></a> <code>Dec 12, 202602:35 PM</code></li>
-    <li><a href="News/2026-12-12/256069-256069.md"><b>හම්බන්තොට බහාලුම් හැසිරවීම වැඩි කරන්න නව දොඹකර 22ක්</b></a> <code>Dec 12, 202602:25 PM</code></li>
-    <li><a href="News/2026-12-12/256068-256068.md"><b>ක්ෂුද්‍ර මූල්‍ය සහ ණය නියාමන අධිකාරී පනතට සංශෝධන ලබන වසරේ පෙබරවාරි මාසයේ</b></a> <code>Dec 12, 202602:11 PM</code></li>
-    <li><a href="News/2026-12-12/256067-7-2055.md"><b>''7%ක ආර්ථික වර්ධනයකට එන්න 2055 වෙයි'' - හර්ෂ ද සිල්වා</b></a> <code>Dec 12, 202602:10 PM</code></li>
+    <li><a href="News/2026-12-13/256087-256087.md"><b>හෙරොයින් සහ අයිස් කිලෝ 10කට අධික ප්‍රමාණයක් සමගින් දෙදනෙකු අත්අඩංගුවට</b></a> <code>Dec 13, 202607:16 AM</code></li>
+    <li><a href="News/2026-12-13/256086-1500.md"><b>මාස දෙකකදී වියළි මිරිස් මිල රු. 1,500කින් ඉහළට</b></a> <code>Dec 13, 202606:54 AM</code></li>
+    <li><a href="News/2026-12-13/256085-256085.md"><b>පස්වරු 2න් පසුව ප්‍රදේශ කිහිපයක  ගිගුරුම් සහිත වැසි</b></a> <code>Dec 13, 202606:38 AM</code></li>
+    <li><a href="News/2026-12-12/256083-256083.md"><b>සේරුවිල - නීලපොළ මුතූර් -  කංගුවේලි ප්‍රදේශවල ජනතාවට ඉවත් වන ලෙස දැනුම්දීමක්</b></a> <code>Dec 12, 202610:51 PM</code></li>
   </ul>
 </details>
 

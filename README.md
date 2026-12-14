@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-14/256147-Facebook-WhatsApp-Instagram.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256147/MediaFile_20261214_050430_889.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/256176-2027-99.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256176/MediaFile_20261214_133116_018.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>Facebook, WhatsApp සහ Instagram සමාජ මාධ්‍ය ජාල බිඳවැටෙයි </h2>
+<h2>2027 අයවැය තෙවන වර කියවීම වැඩි ඡන්ද 99කින් සම්මතයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-14/256147-Facebook-WhatsApp-Instagram.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/256176-2027-99.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/256142-256142.md"><b>පාර්ලිමේන්තු සභාවාරය ඇරඹෙයි - අයවැය තෙවන වර කියවීමේ ඡන්ද විමසීම අද</b></a> <code>Dec 14, 202609:30 AM</code></li>
-    <li><a href="News/2026-12-14/256148-256148.md"><b>නාමල්ගේ ඇප ඉල්ලීම පිළිබඳ පෙත්සම කැඳවීමට දිනදෙයි </b></a> <code>Dec 14, 202611:05 AM</code></li>
-    <li><a href="News/2026-12-14/256146-11-82.md"><b>මාස 11කදී විදෙස්ගත ශ්‍රමිකයන්ගෙන් ඩොලර් බිලියන 8.2ක්</b></a> <code>Dec 14, 202610:21 AM</code></li>
-    <li><a href="News/2026-12-14/256144-256144.md"><b>කොන්ක්‍රීට් මික්සර් රථයකට යටවී පුද්ගලයෙකු මරුට</b></a> <code>Dec 14, 202610:00 AM</code></li>
-    <li><a href="News/2026-12-14/256140-256140.md"><b>පොඩි පැටීගේ  නිවසට ගිනි තබයි</b></a> <code>Dec 14, 202607:49 AM</code></li>
+    <li><a href="News/2026-12-14/256180-256180.md"><b>සෆාරි ජීප් රථ ඇතුළු සංචාරක රියදුරන් ලියාපදිංචියට නව රෙගුලාසි කඩිනමින් ගැසට් කිරීමට පියවර</b></a> <code>Dec 14, 202610:08 PM</code></li>
+    <li><a href="News/2026-12-14/256179-2027.md"><b>2027 විසර්ජන පනත් කෙටුම්පතට කථානායකගේ සහතිකය</b></a> <code>Dec 14, 202609:39 PM</code></li>
+    <li><a href="News/2026-12-14/256178-256178.md"><b>සර්බියාවේ සිදු වූ පිපිරීමෙන් ශ්‍රී ලාංකික ශ්‍රමිකයෙකු තුවාල ලබයි </b></a> <code>Dec 14, 202608:53 PM</code></li>
+    <li><a href="News/2026-12-14/256177-256177.md"><b> අයවැයට පක්ෂව වැටුණු විපක්ෂයේ ඡන්ද දෙක</b></a> <code>Dec 14, 202607:48 PM</code></li>
+    <li><a href="News/2026-12-14/256175-IMF.md"><b>යළි IMF යනවාද ? නැද්ද ? - ජනපතිගෙන් ඉඟියක්</b></a> <code>Dec 14, 202606:38 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-13/256124-549.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256124/MediaFile_20261213_124623_918.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/256147-Facebook-WhatsApp-Instagram.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256147/MediaFile_20261214_050430_889.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මහවැලි ගඟේ ගංවතුර ආරක්ෂක වේල්ල කැඩී යෑමෙන් පුද්ගලයින් 549ක් අවදානමේ</h2>
+<h2>Facebook, WhatsApp සහ Instagram සමාජ මාධ්‍ය ජාල බිඳවැටෙයි </h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-13/256124-549.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/256147-Facebook-WhatsApp-Instagram.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-11/256007-YouTube-4.md"><b>'YouTube'ග්‍රාහකයින් මිලියන 4 පසුකළ මෙරට ප්‍රථම සහ එකම ප්‍රවෘත්ති නාලිකාව බවට 'අද දෙරණ' පත්වෙයි</b></a> <code>Dec 11, 202608:33 AM</code></li>
-    <li><a href="News/2026-12-13/256130-256130.md"><b>ගංවතුරෙන් අසරණ වූ ත්‍රිකුණාමලයේ ජනතාවට නාවික හමුදාවේ රැකවරණය‍</b></a> <code>Dec 13, 202608:55 PM</code></li>
-    <li><a href="News/2026-12-13/256128-256128.md"><b>මනම්පිටිය - ගල්ලෑල්ල අතර වාහන ගමනාගමනය හෙට උදෑසන තෙක් සීමා කෙරේ</b></a> <code>Dec 13, 202607:13 PM</code></li>
-    <li><a href="News/2026-12-13/256127-2025-2026.md"><b>2025/ 2026 වර්ෂය සඳහා ආදායම් බදු වාර්තා ඉදිරිපත් කිරීමේ කාලය හෙටින් අවසන්</b></a> <code>Dec 13, 202606:42 PM</code></li>
-    <li><a href="News/2026-12-13/256125-256125.md"><b>මහවැලි ගඟේ බිඳීගිය වේල්ලේ පිළිසකර කිරීම් හෙට සිට</b></a> <code>Dec 13, 202606:15 PM</code></li>
+    <li><a href="News/2026-12-14/256142-256142.md"><b>පාර්ලිමේන්තු සභාවාරය ඇරඹෙයි - අයවැය තෙවන වර කියවීමේ ඡන්ද විමසීම අද</b></a> <code>Dec 14, 202609:30 AM</code></li>
+    <li><a href="News/2026-12-14/256148-256148.md"><b>නාමල්ගේ ඇප ඉල්ලීම පිළිබඳ පෙත්සම කැඳවීමට දිනදෙයි </b></a> <code>Dec 14, 202611:05 AM</code></li>
+    <li><a href="News/2026-12-14/256146-11-82.md"><b>මාස 11කදී විදෙස්ගත ශ්‍රමිකයන්ගෙන් ඩොලර් බිලියන 8.2ක්</b></a> <code>Dec 14, 202610:21 AM</code></li>
+    <li><a href="News/2026-12-14/256144-256144.md"><b>කොන්ක්‍රීට් මික්සර් රථයකට යටවී පුද්ගලයෙකු මරුට</b></a> <code>Dec 14, 202610:00 AM</code></li>
+    <li><a href="News/2026-12-14/256140-256140.md"><b>පොඩි පැටීගේ  නිවසට ගිනි තබයි</b></a> <code>Dec 14, 202607:49 AM</code></li>
   </ul>
 </details>
 

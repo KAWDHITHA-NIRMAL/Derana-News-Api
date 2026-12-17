@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-17/256340-256340.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256340/MediaFile_20261217_124826_906.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/256345-256345.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256345/MediaFile_20261217_150330_260.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රුසියානු තෙල් මිලදී ගැනීමට ශ්‍රී ලංකාව සූදානමින්</h2>
+<h2>සංචාරක පැමිණීම ලක්ෂ 22 පනී</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/256340-256340.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/256345-256345.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/256342-256342.md"><b>රු. කෝටි 15කට අධික නීතිවිරෝධී දුම්වැටි තොගයක් සමඟ අයෙකු කොටුවෙයි</b></a> <code>Dec 17, 202606:47 PM</code></li>
-    <li><a href="News/2026-12-17/256341-2030.md"><b>2030 වන විට බහුමාන දිළිඳුභාවය සියයට පහකින් අඩු කිරීමේ සැලැසුමක්</b></a> <code>Dec 17, 202606:37 PM</code></li>
-    <li><a href="News/2026-12-17/256339-TikTok-191.md"><b>යුරෝපීය කොමිසමෙන් TikTok සමාගමට යුරෝ බිලියන 1.91ක දඩයක්</b></a> <code>Dec 17, 202606:05 PM</code></li>
-    <li><a href="News/2026-12-17/256338-256338.md"><b>ජනපති සහ ශ්‍රී ලංකා පරිපාලන සේවා සංගමය අතර සාකච්ඡාවක්</b></a> <code>Dec 17, 202605:52 PM</code></li>
-    <li><a href="News/2026-12-17/256337-256337.md"><b>ඉදිරි පැය 36 ගැන  කාලගුණයෙන් නවතම නිවේදනයක්</b></a> <code>Dec 17, 202605:40 PM</code></li>
+    <li><a href="News/2026-12-17/256348-256348.md"><b>ශ්‍රී මහා බෝධියේ ශාඛාවක් රුසියාවේ රෝපණය කිරීමට සැලසුම්</b></a> <code>Dec 17, 202610:20 PM</code></li>
+    <li><a href="News/2026-12-17/256347-Temple-City.md"><b>Temple City ව්‍යාපෘතිය පිළිබඳ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්</b></a> <code>Dec 17, 202609:40 PM</code></li>
+    <li><a href="News/2026-12-17/256346-256346.md"><b>වැලිකන්දේ වධකාගාරයක් පවත්වාගෙන ගියැයි චෝදනා එල්ල වූ පිල්ලෙයාන්</b></a> <code>Dec 17, 202609:12 PM</code></li>
+    <li><a href="News/2026-12-17/256344-256344.md"><b>ජනපති සහ රාජ්‍ය සේවා එක්සත් හෙද සංගමය අතර හමුවක්</b></a> <code>Dec 17, 202608:12 PM</code></li>
+    <li><a href="News/2026-12-17/256343-50000.md"><b>දිට්වා වන්දියෙන් රුපියල් 50,000ක අල්ලස් ගත් සංවර්ධන නිලධාරියා අත්අඩංගුවට</b></a> <code>Dec 17, 202608:01 PM</code></li>
   </ul>
 </details>
 

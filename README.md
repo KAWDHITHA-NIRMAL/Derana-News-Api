@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-17/256309-256309.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256309/MediaFile_20261217_051715_209.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/256340-256340.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256340/MediaFile_20261217_124826_906.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>බදුල්ල හාලිඇල භූ කම්පනය ගැන භූ විද්‍යා සමීක්ෂණ හා පතල් කාර්යාංශයේ නවතම අනාවරණය</h2>
+<h2>රුසියානු තෙල් මිලදී ගැනීමට ශ්‍රී ලංකාව සූදානමින්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/256309-256309.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/256340-256340.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/256314-256314.md"><b>කෙහෙල්බද්දර පද්මේගේ පෙත්සමක් ඉල්ලා අස්කර ගනී</b></a> <code>Dec 17, 202611:47 AM</code></li>
-    <li><a href="News/2026-12-17/256312-256312.md"><b>සිරිලිය සවිය සංවිධානයේ හිටපු භාණ්ඩාගාරික අත්අඩංගුවට </b></a> <code>Dec 17, 202611:20 AM</code></li>
-    <li><a href="News/2026-12-17/256311-256311.md"><b>යෝෂිතගේ තවත් නඩුවක්  විභාගයට දින දෙයි</b></a> <code>Dec 17, 202611:07 AM</code></li>
-    <li><a href="News/2026-12-17/256310-CID.md"><b>විනය පරීක්ෂණයක සාක්ෂි දීමට ‘හරක් කටා’ ඇතුළු තිදෙනෙකු CID වෙත ඉදිරිපත් කරන්නැයි නියෝග</b></a> <code>Dec 17, 202611:00 AM</code></li>
-    <li><a href="News/2026-12-17/256308-256308.md"><b>මෙරට සිදුවන රිය අනතුරුවලින්  40%ක් යතුරුපැදි අනතුරු</b></a> <code>Dec 17, 202610:17 AM</code></li>
+    <li><a href="News/2026-12-17/256342-256342.md"><b>රු. කෝටි 15කට අධික නීතිවිරෝධී දුම්වැටි තොගයක් සමඟ අයෙකු කොටුවෙයි</b></a> <code>Dec 17, 202606:47 PM</code></li>
+    <li><a href="News/2026-12-17/256341-2030.md"><b>2030 වන විට බහුමාන දිළිඳුභාවය සියයට පහකින් අඩු කිරීමේ සැලැසුමක්</b></a> <code>Dec 17, 202606:37 PM</code></li>
+    <li><a href="News/2026-12-17/256339-TikTok-191.md"><b>යුරෝපීය කොමිසමෙන් TikTok සමාගමට යුරෝ බිලියන 1.91ක දඩයක්</b></a> <code>Dec 17, 202606:05 PM</code></li>
+    <li><a href="News/2026-12-17/256338-256338.md"><b>ජනපති සහ ශ්‍රී ලංකා පරිපාලන සේවා සංගමය අතර සාකච්ඡාවක්</b></a> <code>Dec 17, 202605:52 PM</code></li>
+    <li><a href="News/2026-12-17/256337-256337.md"><b>ඉදිරි පැය 36 ගැන  කාලගුණයෙන් නවතම නිවේදනයක්</b></a> <code>Dec 17, 202605:40 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-18/256349-256349.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256349/MediaFile_20261218_005512_701.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/256362-256362.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256362/MediaFile_20261218_052304_416.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දිස්ත්‍රික්ක කිහිපයකට මි.මී. 75 ඉක්මවූ වැසි</h2>
+<h2>ඩයනා ගමගේට වසරක සිරදඬුවම්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/256349-256349.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/256362-256362.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-18/256352-256352.md"><b>කුමන ජාතික උද්‍යානය ලබන 21දා සිට යළි විවෘත කෙරේ</b></a> <code>Dec 18, 202607:03 AM</code></li>
-    <li><a href="News/2026-12-18/256350-256350.md"><b>රවී සහ ඇලෝසියස්ගේ ප්‍රතිශෝධන පෙත්සම් ගැන නියෝගය ජනවාරි 11</b></a> <code>Dec 18, 202606:43 AM</code></li>
-    <li><a href="News/2026-12-17/256348-256348.md"><b>ශ්‍රී මහා බෝධියේ ශාඛාවක් රුසියාවේ රෝපණය කිරීමට සැලසුම්</b></a> <code>Dec 17, 202610:20 PM</code></li>
-    <li><a href="News/2026-12-17/256347-Temple-City.md"><b>Temple City ව්‍යාපෘතිය පිළිබඳ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්</b></a> <code>Dec 17, 202609:40 PM</code></li>
-    <li><a href="News/2026-12-17/256346-256346.md"><b>වැලිකන්දේ වධකාගාරයක් පවත්වාගෙන ගියැයි චෝදනා එල්ල වූ පිල්ලෙයාන්</b></a> <code>Dec 17, 202609:12 PM</code></li>
+    <li><a href="News/2026-12-18/256370-256370.md"><b>රු. ලක්ෂ 11කට ආසන්න අයිස් මත්ද්‍රව්‍ය සමග කඩුවෙල ඉන්දික අත්අඩංගුවට</b></a> <code>Dec 18, 202612:26 PM</code></li>
+    <li><a href="News/2026-12-18/256369-256369.md"><b>ශ්‍රී ලංකාවේ කුකුළු නිෂ්පාදන සඳහා සිංගප්පූරු වෙළෙඳපොළ විවෘත වෙයි</b></a> <code>Dec 18, 202612:22 PM</code></li>
+    <li><a href="News/2026-12-18/256368-256368.md"><b>ගිනිගත් විදේශීය නෞකාවක සිටි 23 දෙනෙකු ශ්‍රී ලංකාවේ සම්බන්ධීකරණයෙන් බේරාගනී</b></a> <code>Dec 18, 202612:00 PM</code></li>
+    <li><a href="News/2026-12-18/256367-GMOA.md"><b>ජනාධිපතිවරයා සමග පැවැත්වෙන සාකච්ඡාවෙන් පසු කරන දේ GMOA කියයි</b></a> <code>Dec 18, 202611:55 AM</code></li>
+    <li><a href="News/2026-12-18/256366-256366.md"><b>පූජ්‍ය ඕමල්පේ සෝභිත හිමි රාමඤ්ඤ මහා නිකායේ අනුනායක පදවියට</b></a> <code>Dec 18, 202611:53 AM</code></li>
   </ul>
 </details>
 

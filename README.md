@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-18/256362-256362.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256362/MediaFile_20261218_052304_416.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/256394-600km.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256394/MediaFile_20261218_130256_080.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඩයනා ගමගේට වසරක සිරදඬුවම්</h2>
+<h2>වායුගෝලයේ කැලඹිලි ස්වභාවය අඩු පීඩන තත්ත්වයක් දක්වා - හම්බන්තොටට 600km දුරින්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/256362-256362.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/256394-600km.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-18/256370-256370.md"><b>රු. ලක්ෂ 11කට ආසන්න අයිස් මත්ද්‍රව්‍ය සමග කඩුවෙල ඉන්දික අත්අඩංගුවට</b></a> <code>Dec 18, 202612:26 PM</code></li>
-    <li><a href="News/2026-12-18/256369-256369.md"><b>ශ්‍රී ලංකාවේ කුකුළු නිෂ්පාදන සඳහා සිංගප්පූරු වෙළෙඳපොළ විවෘත වෙයි</b></a> <code>Dec 18, 202612:22 PM</code></li>
-    <li><a href="News/2026-12-18/256368-256368.md"><b>ගිනිගත් විදේශීය නෞකාවක සිටි 23 දෙනෙකු ශ්‍රී ලංකාවේ සම්බන්ධීකරණයෙන් බේරාගනී</b></a> <code>Dec 18, 202612:00 PM</code></li>
-    <li><a href="News/2026-12-18/256367-GMOA.md"><b>ජනාධිපතිවරයා සමග පැවැත්වෙන සාකච්ඡාවෙන් පසු කරන දේ GMOA කියයි</b></a> <code>Dec 18, 202611:55 AM</code></li>
-    <li><a href="News/2026-12-18/256366-256366.md"><b>පූජ්‍ය ඕමල්පේ සෝභිත හිමි රාමඤ්ඤ මහා නිකායේ අනුනායක පදවියට</b></a> <code>Dec 18, 202611:53 AM</code></li>
+    <li><a href="News/2026-12-18/256397-27-24.md"><b>ප්‍රධාන ජලාශ 27ක් සහ මධ්‍ය පරිමාණ ජලාශ 24කට අධික සංඛ්‍යාවක් වාන් දමයි</b></a> <code>Dec 18, 202606:47 PM</code></li>
+    <li><a href="News/2026-12-18/256395-GMOA.md"><b>සාකච්ඡාව ප්‍රශස්තයි - ජනපති හමුවීමෙන් පසු GMOA කියයි</b></a> <code>Dec 18, 202606:28 PM</code></li>
+    <li><a href="News/2026-12-18/256392-220000.md"><b>ආබාධිතයින්ගේ ජීවනාධාර දීමනාව ලබන ප්‍රතිලාභීන් 220,000 දක්වා ඉහළට</b></a> <code>Dec 18, 202605:57 PM</code></li>
+    <li><a href="News/2026-12-18/256390-256390.md"><b>දෙසැම්බර් අස්වැසුම දීමනාව අද සිට</b></a> <code>Dec 18, 202605:07 PM</code></li>
+    <li><a href="News/2026-12-18/256388-256388.md"><b>පාසල් සිසුන්ගේ පාවහන් තිළිණපත් සඳහා ලබාදී තිබූ කාලය දීර්ඝ කෙරේ</b></a> <code>Dec 18, 202604:44 PM</code></li>
   </ul>
 </details>
 

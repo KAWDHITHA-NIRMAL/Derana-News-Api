@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-17/256345-256345.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256345/MediaFile_20261217_150330_260.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/256349-256349.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256349/MediaFile_20261218_005512_701.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>සංචාරක පැමිණීම ලක්ෂ 22 පනී</h2>
+<h2>දිස්ත්‍රික්ක කිහිපයකට මි.මී. 75 ඉක්මවූ වැසි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/256345-256345.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/256349-256349.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-18/256352-256352.md"><b>කුමන ජාතික උද්‍යානය ලබන 21දා සිට යළි විවෘත කෙරේ</b></a> <code>Dec 18, 202607:03 AM</code></li>
+    <li><a href="News/2026-12-18/256350-256350.md"><b>රවී සහ ඇලෝසියස්ගේ ප්‍රතිශෝධන පෙත්සම් ගැන නියෝගය ජනවාරි 11</b></a> <code>Dec 18, 202606:43 AM</code></li>
     <li><a href="News/2026-12-17/256348-256348.md"><b>ශ්‍රී මහා බෝධියේ ශාඛාවක් රුසියාවේ රෝපණය කිරීමට සැලසුම්</b></a> <code>Dec 17, 202610:20 PM</code></li>
     <li><a href="News/2026-12-17/256347-Temple-City.md"><b>Temple City ව්‍යාපෘතිය පිළිබඳ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්</b></a> <code>Dec 17, 202609:40 PM</code></li>
     <li><a href="News/2026-12-17/256346-256346.md"><b>වැලිකන්දේ වධකාගාරයක් පවත්වාගෙන ගියැයි චෝදනා එල්ල වූ පිල්ලෙයාන්</b></a> <code>Dec 17, 202609:12 PM</code></li>
-    <li><a href="News/2026-12-17/256344-256344.md"><b>ජනපති සහ රාජ්‍ය සේවා එක්සත් හෙද සංගමය අතර හමුවක්</b></a> <code>Dec 17, 202608:12 PM</code></li>
-    <li><a href="News/2026-12-17/256343-50000.md"><b>දිට්වා වන්දියෙන් රුපියල් 50,000ක අල්ලස් ගත් සංවර්ධන නිලධාරියා අත්අඩංගුවට</b></a> <code>Dec 17, 202608:01 PM</code></li>
   </ul>
 </details>
 

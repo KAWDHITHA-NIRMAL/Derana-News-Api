@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-19/256406-256406.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256406/MediaFile_20261219_011822_081.png" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/256414-100-2.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256414/MediaFile_20261219_060822_575.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගණේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයා 'SF ජගත්' ඩුබායි සිට කුදලන් එයි</h2>
+<h2>දකුණු මුහුදේ ඇල්ලූ ධීවර යාත්‍රාවේ හෙරොයින් කිලෝ 100ක් - වටිනාකම රු. බිලියන 2කට අධිකයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/256406-256406.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/256414-100-2.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/256405-500Km.md"><b>අඩුපීඩන කලාපය දකුණු වෙරළ තීරය දෙසට - හම්බන්තොට සිට 500Km දුරින්</b></a> <code>Dec 19, 202606:22 AM</code></li>
-    <li><a href="News/2026-12-18/256404-256404.md"><b>අසෝක රන්වලගේ පුතා සහ බිරිඳ සැත්කමකදී එක්ව කටයුතු කරයි</b></a> <code>Dec 18, 202610:01 PM</code></li>
-    <li><a href="News/2026-12-18/256403-GMOA.md"><b>ජනපති සමග සාකච්ඡා කළ GMOA ඉල්ලීම් ගැන ජනපති මාධ්‍ය අංශයෙන් නිවේදනයක්</b></a> <code>Dec 18, 202609:44 PM</code></li>
-    <li><a href="News/2026-12-18/256402-256402.md"><b>ව්‍යාජ ලේබල් යොදා මිරිස් කුඩු අලෙවි කිරීමේ ජාවාරමක් </b></a> <code>Dec 18, 202609:19 PM</code></li>
-    <li><a href="News/2026-12-18/256401-256401.md"><b>ලොව දක්ෂිණ ධ්‍රැවයට ළඟාවූ ප්‍රථම ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසගත වෙයි</b></a> <code>Dec 18, 202608:20 PM</code></li>
+    <li><a href="News/2026-12-19/256413-256413.md"><b>ගාල්ල දුම්රිය ස්ථානයේ අවන්හලක වෙඩිතැබීමක්</b></a> <code>Dec 19, 202611:15 AM</code></li>
+    <li><a href="News/2026-12-19/256412-256412.md"><b>නාවික හමුදා භාරයට ගත් ධීවර යාත්‍රාව ගාල්ල වරායට</b></a> <code>Dec 19, 202610:23 AM</code></li>
+    <li><a href="News/2026-12-19/256411-256411.md"><b>ඓතිහාසික ජයක් සොයා භාරත පුතුන්ට එරෙහිව ශ්‍රී ලංකාව අද සටනට</b></a> <code>Dec 19, 202609:57 AM</code></li>
+    <li><a href="News/2026-12-19/256409-256409.md"><b>හිසේ තුවාල සහිත මළ සිරුරක් හොරණ, මාහේන ප්‍රදේශයේ - ලේ තැවරුණු යතුරුපැදියක්ද සොයාගැනේ</b></a> <code>Dec 19, 202608:40 AM</code></li>
+    <li><a href="News/2026-12-19/256407-256407.md"><b>මත්ද්‍රව්‍ය ප්‍රවාහනය කළ බවට සැක බහුදින ධීවර යාත්‍රාවක් නාවික හමුදා භාරයට</b></a> <code>Dec 19, 202607:32 AM</code></li>
   </ul>
 </details>
 

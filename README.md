@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-19/256428-GMOA.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256428/MediaFile_20261219_113814_923.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/256435-256435.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256435/MediaFile_20261219_140250_409.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජනපති සමග සාකච්ඡාවේදී ලැබූ ප්‍රගතිය GMOA කියයි</h2>
+<h2>බෙංගාල බොක්කේ අඩු පීඩන කලාපය පීඩන අවපාතයක් දක්වා වර්ධනය වන ලකුණු  </h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/256428-GMOA.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/256435-256435.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/256431-312.md"><b>සිංහ පුතුන්ගෙන් ඉන්දියාවට ලකුණු 312ක ඉලක්කයක්</b></a> <code>Dec 19, 202605:48 PM</code></li>
-    <li><a href="News/2026-12-19/256427-25000.md"><b>පාසලට සිසුවෙකු ඇතුළත් කර ගන්න රු.25,000ක  අල්ලසක් ගත් විදුහල්පති අත්අඩංගුවට</b></a> <code>Dec 19, 202605:02 PM</code></li>
-    <li><a href="News/2026-12-19/256426-256426.md"><b>වසරේ මේ දක්වා රුපියල සියයට 7කින් අවප්‍රමාණය වෙයි</b></a> <code>Dec 19, 202604:32 PM</code></li>
-    <li><a href="News/2026-12-19/256425-256425.md"><b>ඩෙංගු පරීක්ෂාවට ගිය  සෞඛ්‍ය නිලධාරියෙකු විදුලිසැර වැදී මරුට</b></a> <code>Dec 19, 202604:15 PM</code></li>
-    <li><a href="News/2026-12-19/256422-470.md"><b>අඩුපීඩන කලාපය හම්බන්තොට  සිට කිලෝමීටර් 470ක් දුරින්</b></a> <code>Dec 19, 202603:15 PM</code></li>
+    <li><a href="News/2026-12-19/256441-256441.md"><b>නත්තල් සහ නව වසර වෙනුවෙන් කොළඹ ඇතුළු නගර කිහිපයක පොලිස් උපකාරක සේවා මධ්‍යස්ථාන</b></a> <code>Dec 19, 202610:28 PM</code></li>
+    <li><a href="News/2026-12-19/256440-256440.md"><b>අවසන් එක්දින තරගයෙන්  ඉන්දියාවට කඩුලු 9ක ජයක්</b></a> <code>Dec 19, 202609:25 PM</code></li>
+    <li><a href="News/2026-12-19/256439-256439.md"><b>මෙරට මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් පිරිසක් නාවික හමුදා භාරයට</b></a> <code>Dec 19, 202609:11 PM</code></li>
+    <li><a href="News/2026-12-19/256438-256438.md"><b>මිනිස් පරිභෝජනයට නුසුදුසු ආහාර අලෙවි කරන වෙළෙඳුන් සොයා වැටලීම්</b></a> <code>Dec 19, 202608:41 PM</code></li>
+    <li><a href="News/2026-12-19/256437-256437.md"><b>ගාල්ලේ වෙඩි තැබීම ගැන තවත් තොරතුරු හෙළිවෙයි - හොරණදී සොයා ගත් මළසිරුර ගැනත් තොරතුරු එළියට</b></a> <code>Dec 19, 202608:15 PM</code></li>
   </ul>
 </details>
 

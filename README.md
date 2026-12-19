@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-18/256394-600km.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256394/MediaFile_20261218_130256_080.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/256406-256406.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256406/MediaFile_20261219_011822_081.png" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වායුගෝලයේ කැලඹිලි ස්වභාවය අඩු පීඩන තත්ත්වයක් දක්වා - හම්බන්තොටට 600km දුරින්</h2>
+<h2>ගණේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයා 'SF ජගත්' ඩුබායි සිට කුදලන් එයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/256394-600km.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/256406-256406.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-19/256405-500Km.md"><b>අඩුපීඩන කලාපය දකුණු වෙරළ තීරය දෙසට - හම්බන්තොට සිට 500Km දුරින්</b></a> <code>Dec 19, 202606:22 AM</code></li>
     <li><a href="News/2026-12-18/256404-256404.md"><b>අසෝක රන්වලගේ පුතා සහ බිරිඳ සැත්කමකදී එක්ව කටයුතු කරයි</b></a> <code>Dec 18, 202610:01 PM</code></li>
     <li><a href="News/2026-12-18/256403-GMOA.md"><b>ජනපති සමග සාකච්ඡා කළ GMOA ඉල්ලීම් ගැන ජනපති මාධ්‍ය අංශයෙන් නිවේදනයක්</b></a> <code>Dec 18, 202609:44 PM</code></li>
     <li><a href="News/2026-12-18/256402-256402.md"><b>ව්‍යාජ ලේබල් යොදා මිරිස් කුඩු අලෙවි කිරීමේ ජාවාරමක් </b></a> <code>Dec 18, 202609:19 PM</code></li>
     <li><a href="News/2026-12-18/256401-256401.md"><b>ලොව දක්ෂිණ ධ්‍රැවයට ළඟාවූ ප්‍රථම ශ්‍රී ලාංකිකයා ලෙස ජොහාන් පීරිස් ඉතිහාසගත වෙයි</b></a> <code>Dec 18, 202608:20 PM</code></li>
-    <li><a href="News/2026-12-18/256400-256400.md"><b>කොටසක් කඩාවැටුණු දීඝවාපි මහාසෑයේ ඉදිරි කටයුතු පිළිබඳ තීරණ රැසක්</b></a> <code>Dec 18, 202608:17 PM</code></li>
   </ul>
 </details>
 

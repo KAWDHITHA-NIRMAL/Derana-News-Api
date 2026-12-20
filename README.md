@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-20/256458-256458.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256458/MediaFile_20261220_070615_449.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/256477-256477.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256477/MediaFile_20261220_130259_136.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මෙරට කෘෂිකාර්මික අංශය තෙවන කාර්තුවේදී සියයට 4.9කින් හැකිළෙයි</h2>
+<h2>ගල්කිස්සේ දී දුම්රියක ගැටී මව, දියණිය ඇතුළු කාන්තාවන් තිදෙනෙකු මරුට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/256458-256458.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/256477-256477.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-20/256457-256457.md"><b>එළැඹෙන උත්සව සමයට හෙට සිට විශේෂ බස්රථ සේවාවක්</b></a> <code>Dec 20, 202612:14 PM</code></li>
-    <li><a href="News/2026-12-20/256456-256456.md"><b>දිස්ත්‍රික්ක 14කට තද වැසි ගැන කාලගුණයෙන් නිවේදනයක්</b></a> <code>Dec 20, 202611:45 AM</code></li>
-    <li><a href="News/2026-12-20/256455-256455.md"><b>දිවයින පුරා සුපිරි වෙළෙඳසැල් ඉලක්ක කර පාරිභෝගික සේවා අධිකාරියෙන් එක් දිනකදී විශේෂ වැටලීම් 66ක්</b></a> <code>Dec 20, 202611:37 AM</code></li>
-    <li><a href="News/2026-12-20/256454-256454.md"><b>කොළඹ වරායේ නාඳුනන පිරිමි මළ සිරුරක්</b></a> <code>Dec 20, 202611:16 AM</code></li>
-    <li><a href="News/2026-12-20/256453-256453.md"><b>සෝමාවතිය - සුංගාවිල මාර්ගය දින 12කට පසුව බර වාහන ධාවනයට පමණක් විවෘත වෙයි</b></a> <code>Dec 20, 202610:58 AM</code></li>
+    <li><a href="News/2026-12-20/256479-256479.md"><b>උඩවලව ෆේස්බුක් සාද වැටලීමේ සැකකරුවන් 17කට ඇප</b></a> <code>Dec 20, 202606:43 PM</code></li>
+    <li><a href="News/2026-12-20/256478-256478.md"><b>අඟුණුකොළපැලැස්ස බන්ධනාගාරයේ නිලධාරීන් 06කගේ වැඩ තහනම්</b></a> <code>Dec 20, 202606:31 PM</code></li>
+    <li><a href="News/2026-12-20/256476-19-20.md"><b>ආසියානු වයස 19න් පහළ කාන්තා විස්සයි20 ශූරතාව ඉන්දියාවට</b></a> <code>Dec 20, 202605:44 PM</code></li>
+    <li><a href="News/2026-12-20/256474-NBRI.md"><b>ඉඩම් මිලදී ගැනීමේදී සැලකිලිමත් වන්න — NBRI</b></a> <code>Dec 20, 202605:04 PM</code></li>
+    <li><a href="News/2026-12-20/256472-256472.md"><b>දිවයිනේ ප්‍රධාන ජලාශ රැසක ජල ධාරිතාව ඉහළට - වාන් දොරටු විවෘත කෙරේ</b></a> <code>Dec 20, 202604:46 PM</code></li>
   </ul>
 </details>
 

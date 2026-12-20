@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-20/256442-300.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256442/MediaFile_20261220_005716_313.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/256458-256458.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256458/MediaFile_20261220_070615_449.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අඩු පීඩන කලාපය හම්බන්තොට සිට කිලෝමීටර් 300ක් දුරින්</h2>
+<h2>මෙරට කෘෂිකාර්මික අංශය තෙවන කාර්තුවේදී සියයට 4.9කින් හැකිළෙයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/256442-300.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/256458-256458.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-20/256444-256444.md"><b>මහවැලි ගඟේ ගංවතුර ආරක්ෂක වේල්ල යථා තත්ත්වයට පත් කිරීම අදත්</b></a> <code>Dec 20, 202606:58 AM</code></li>
-    <li><a href="News/2026-12-20/256443-256443.md"><b>පාස්කු ප්‍රහාරය සම්බන්ධව සැකපිට  ලුතිනන් කර්නල්වරයෙකු අත්අඩංගුවට</b></a> <code>Dec 20, 202606:53 AM</code></li>
-    <li><a href="News/2026-12-19/256441-256441.md"><b>නත්තල් සහ නව වසර වෙනුවෙන් කොළඹ ඇතුළු නගර කිහිපයක පොලිස් උපකාරක සේවා මධ්‍යස්ථාන</b></a> <code>Dec 19, 202610:28 PM</code></li>
-    <li><a href="News/2026-12-19/256440-256440.md"><b>අවසන් එක්දින තරගයෙන්  ඉන්දියාවට කඩුලු 9ක ජයක්</b></a> <code>Dec 19, 202609:25 PM</code></li>
-    <li><a href="News/2026-12-19/256439-256439.md"><b>මෙරට මුහුදු සීමාව උල්ලංඝනය කළ ඉන්දීය ධීවරයින් පිරිසක් නාවික හමුදා භාරයට</b></a> <code>Dec 19, 202609:11 PM</code></li>
+    <li><a href="News/2026-12-20/256457-256457.md"><b>එළැඹෙන උත්සව සමයට හෙට සිට විශේෂ බස්රථ සේවාවක්</b></a> <code>Dec 20, 202612:14 PM</code></li>
+    <li><a href="News/2026-12-20/256456-256456.md"><b>දිස්ත්‍රික්ක 14කට තද වැසි ගැන කාලගුණයෙන් නිවේදනයක්</b></a> <code>Dec 20, 202611:45 AM</code></li>
+    <li><a href="News/2026-12-20/256455-256455.md"><b>දිවයින පුරා සුපිරි වෙළෙඳසැල් ඉලක්ක කර පාරිභෝගික සේවා අධිකාරියෙන් එක් දිනකදී විශේෂ වැටලීම් 66ක්</b></a> <code>Dec 20, 202611:37 AM</code></li>
+    <li><a href="News/2026-12-20/256454-256454.md"><b>කොළඹ වරායේ නාඳුනන පිරිමි මළ සිරුරක්</b></a> <code>Dec 20, 202611:16 AM</code></li>
+    <li><a href="News/2026-12-20/256453-256453.md"><b>සෝමාවතිය - සුංගාවිල මාර්ගය දින 12කට පසුව බර වාහන ධාවනයට පමණක් විවෘත වෙයි</b></a> <code>Dec 20, 202610:58 AM</code></li>
   </ul>
 </details>
 

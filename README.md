@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-21/256505-256505.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256505/MediaFile_20261221_094325_454.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/256522-256522.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256522/MediaFile_20261221_161700_735.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නොවැම්බර්යේ උද්ධමනය 9.8% දක්වා ඉහළට</h2>
+<h2>උසස් පෙළ විභාග ප්‍රතිඵල නිකුත් කෙරේ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/256505-256505.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/256522-256522.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/256506-256506.md"><b>උත්සව සමයේ කොළඹට විශේෂ රථවාහන සැලැස්මක්</b></a> <code>Dec 21, 202603:22 PM</code></li>
-    <li><a href="News/2026-12-21/256503-2026-11-3280.md"><b>2026 වසරේ මුල් මාස 11 තුළ ත්‍රිකුණාමලය වරායේ ආදායම රු. මිලියන 3,280ක්</b></a> <code>Dec 21, 202602:55 PM</code></li>
-    <li><a href="News/2026-12-21/256502-256502.md"><b>විගමනික ශ්‍රමික ප්‍රජාවගේ ගැටලු විසඳීමට කඩිනම් පියවර</b></a> <code>Dec 21, 202602:21 PM</code></li>
-    <li><a href="News/2026-12-21/256501-256501.md"><b>සීනි භාවිතය පිළිකා අවදානම වැඩි වීමට හේතුවක්</b></a> <code>Dec 21, 202602:11 PM</code></li>
-    <li><a href="News/2026-12-21/256500-TISL.md"><b>රාජ්‍ය පෞද්ගලික හවුල් ව්‍යාපාර පනත් කෙටුම්පතට එරෙහිව TISL ශ්‍රේෂ්ඨාධිකරණයට</b></a> <code>Dec 21, 202601:40 PM</code></li>
+    <li><a href="News/2026-12-21/256523-256523.md"><b>උත්සව සමයේ දරුවන්ගේ ආරක්ෂාව ගැන උනන්දු වන්න! සෞඛ්‍ය අංශයෙන් දැනුම්දීමක්...</b></a> <code>Dec 21, 202610:07 PM</code></li>
+    <li><a href="News/2026-12-21/256521-256521.md"><b> පහසුකම් රැසක් සමගින් දුම්රිය මගීන්ට අලුත් ඇප් එකක්</b></a> <code>Dec 21, 202609:20 PM</code></li>
+    <li><a href="News/2026-12-21/256520-20-185000.md"><b>දෙසැම්බර් මස මුල් දින 20 තුළ සංචාරක පැමිණීම් 185,000 ඉක්මවයි</b></a> <code>Dec 21, 202609:10 PM</code></li>
+    <li><a href="News/2026-12-21/256518-256518.md"><b>UN ලැයිස්තුගත පුද්ගලයන්ගේ සහ ආයතනවල වත්කම් තහනම් කිරීමට ආරක්ෂක අමාත්‍යාංශයෙන් නව නියෝගයක්</b></a> <code>Dec 21, 202607:29 PM</code></li>
+    <li><a href="News/2026-12-21/256517-256517.md"><b>වසරේ දිගම රාත්‍රිය හා කෙටිම දිවා කාලය හෙට උදාවෙයි</b></a> <code>Dec 21, 202607:06 PM</code></li>
   </ul>
 </details>
 

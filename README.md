@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-21/256485-550.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256485/MediaFile_20261221_003005_007.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/256505-256505.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256505/MediaFile_20261221_094325_454.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අඩු පීඩන කලාපය හම්බන්තොට සිට කිලෝමීටර් 550ක් දුරින් </h2>
+<h2>නොවැම්බර්යේ උද්ධමනය 9.8% දක්වා ඉහළට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/256485-550.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/256505-256505.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/256488-256488.md"><b>දිවයිනේ ප්‍රදේශ කිහිපයක මාරක අනතුරු - තරුණයෙකු ඇතුළු තිදෙනෙකු ජීවිතක්ෂයට</b></a> <code>Dec 21, 202607:34 AM</code></li>
-    <li><a href="News/2026-12-21/256487-256487.md"><b>කොටහේනේ ඝාතනයක්</b></a> <code>Dec 21, 202606:49 AM</code></li>
-    <li><a href="News/2026-12-21/256486-256486.md"><b>උත්සව සමයේ ගිනිකෙළි අනතුරුවලින් දරුවන් ආරක්ෂා කර ගන්නැයි ඉල්ලීමක්</b></a> <code>Dec 21, 202606:29 AM</code></li>
-    <li><a href="News/2026-12-20/256483-AIADMK.md"><b>ජනපතිට කළ ඉන්දීය ජනරජ දින ආරාධනය ගැන AIADMK විරෝධය</b></a> <code>Dec 20, 202610:24 PM</code></li>
-    <li><a href="News/2026-12-20/256482-256482.md"><b>ප්‍රාචීන පණ්ඩිත උපාධි ප්‍රදානෝත්සවය ජනාධිපති ප්‍රධානත්වයෙන්</b></a> <code>Dec 20, 202609:41 PM</code></li>
+    <li><a href="News/2026-12-21/256506-256506.md"><b>උත්සව සමයේ කොළඹට විශේෂ රථවාහන සැලැස්මක්</b></a> <code>Dec 21, 202603:22 PM</code></li>
+    <li><a href="News/2026-12-21/256503-2026-11-3280.md"><b>2026 වසරේ මුල් මාස 11 තුළ ත්‍රිකුණාමලය වරායේ ආදායම රු. මිලියන 3,280ක්</b></a> <code>Dec 21, 202602:55 PM</code></li>
+    <li><a href="News/2026-12-21/256502-256502.md"><b>විගමනික ශ්‍රමික ප්‍රජාවගේ ගැටලු විසඳීමට කඩිනම් පියවර</b></a> <code>Dec 21, 202602:21 PM</code></li>
+    <li><a href="News/2026-12-21/256501-256501.md"><b>සීනි භාවිතය පිළිකා අවදානම වැඩි වීමට හේතුවක්</b></a> <code>Dec 21, 202602:11 PM</code></li>
+    <li><a href="News/2026-12-21/256500-TISL.md"><b>රාජ්‍ය පෞද්ගලික හවුල් ව්‍යාපාර පනත් කෙටුම්පතට එරෙහිව TISL ශ්‍රේෂ්ඨාධිකරණයට</b></a> <code>Dec 21, 202601:40 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-21/256522-256522.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256522/MediaFile_20261221_161700_735.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/256526-256526.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256526/MediaFile_20261222_002941_880.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උසස් පෙළ විභාග ප්‍රතිඵල නිකුත් කෙරේ</h2>
+<h2>ලංකාවම හෙල්ලූ උසස් පෙළ විශිෂ්ටයෝ මෙන්න</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/256522-256522.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/256526-256526.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/256523-256523.md"><b>උත්සව සමයේ දරුවන්ගේ ආරක්ෂාව ගැන උනන්දු වන්න! සෞඛ්‍ය අංශයෙන් දැනුම්දීමක්...</b></a> <code>Dec 21, 202610:07 PM</code></li>
-    <li><a href="News/2026-12-21/256521-256521.md"><b> පහසුකම් රැසක් සමගින් දුම්රිය මගීන්ට අලුත් ඇප් එකක්</b></a> <code>Dec 21, 202609:20 PM</code></li>
-    <li><a href="News/2026-12-21/256520-20-185000.md"><b>දෙසැම්බර් මස මුල් දින 20 තුළ සංචාරක පැමිණීම් 185,000 ඉක්මවයි</b></a> <code>Dec 21, 202609:10 PM</code></li>
-    <li><a href="News/2026-12-21/256518-256518.md"><b>UN ලැයිස්තුගත පුද්ගලයන්ගේ සහ ආයතනවල වත්කම් තහනම් කිරීමට ආරක්ෂක අමාත්‍යාංශයෙන් නව නියෝගයක්</b></a> <code>Dec 21, 202607:29 PM</code></li>
-    <li><a href="News/2026-12-21/256517-256517.md"><b>වසරේ දිගම රාත්‍රිය හා කෙටිම දිවා කාලය හෙට උදාවෙයි</b></a> <code>Dec 21, 202607:06 PM</code></li>
+    <li><a href="News/2026-12-22/256530-256530.md"><b>මෙරට පිළිකා රෝගීන් වැඩිවීමට හේතුව ගැන වෛද්‍යවරුන්ගෙන් පැහැදිලි කිරීමක්</b></a> <code>Dec 22, 202606:49 AM</code></li>
+    <li><a href="News/2026-12-22/256529-Visit-Visa.md"><b>Visit Visa එකෙන් ඉන්දියාවට ගිහින් මාල කැඩු ලංකාවේ පහක් අත්අඩංගුවට</b></a> <code>Dec 22, 202606:42 AM</code></li>
+    <li><a href="News/2026-12-22/256527-256527.md"><b>ඉන්දු - ලංකා පළමු විස්සයි විස්ස තරගය අද</b></a> <code>Dec 22, 202606:35 AM</code></li>
+    <li><a href="News/2026-12-22/256528-256528.md"><b>දේශීය ආදායම් දෙපාර්තමේන්තුවෙන් තවත් වාර්තාවක්</b></a> <code>Dec 22, 202606:21 AM</code></li>
+    <li><a href="News/2026-12-22/256525-256525.md"><b>ප්‍රදේශ කිහිපයකට අදත් තැන තැන වැසි</b></a> <code>Dec 22, 202605:33 AM</code></li>
   </ul>
 </details>
 

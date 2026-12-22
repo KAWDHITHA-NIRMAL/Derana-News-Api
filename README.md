@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-22/256533-256533.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256533/MediaFile_20261222_031005_987.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/256571-256571.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256571/MediaFile_20261222_142253_789.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උසස් පෙළ විශිෂ්ටයෝ සහ සරසවි ප්‍රවේශය ලැබූවන් ගැන විභාග කොමසාරිස්ගෙන් දැනුම්දීමක්</h2>
+<h2>මන්ත්‍රී විශ්‍රාම වැටුප ගැන චිත්‍රසිරි කමිටුවෙන් නිර්දේශ</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-22/256533-256533.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/256571-256571.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-22/256543-256543.md"><b>පරිගණක හදිසි ප්‍රතිචාර සංසදයෙන් ජනතාවට විශේෂ නිවේදනයක්...</b></a> <code>Dec 22, 202601:25 PM</code></li>
-    <li><a href="News/2026-12-22/256542-256542.md"><b>කටුනායක ගුවන්තොටට ආ තර්ජනාත්මක ඇමතුමේ සුලමුල හෙළි වෙයි</b></a> <code>Dec 22, 202601:23 PM</code></li>
-    <li><a href="News/2026-12-22/256540-256540.md"><b>ත්‍රස්තවාදයට අනුබලදීමේ චෝදනාවට තවත් තිදෙනෙකු අසාදු ලේඛනයට</b></a> <code>Dec 22, 202612:04 PM</code></li>
-    <li><a href="News/2026-12-22/256539-2026-121218-87.md"><b>2026 වසරේ මේ දක්වා වාර්තා වූ ඩෙංගු රෝගීන් සංඛ්‍යාව 121,218යි - මරණ 87ක්</b></a> <code>Dec 22, 202611:55 AM</code></li>
-    <li><a href="News/2026-12-22/256537-256537.md"><b>වසර 12කට පසු සැබෑ වෙන නිවාස සිහිනය</b></a> <code>Dec 22, 202611:16 AM</code></li>
+    <li><a href="News/2026-12-22/256573-Online.md"><b>උසස් පෙළ විභාගයයේ සහතික පත්‍ර නිකුත් කිරීම Online මගින් විතරයි</b></a> <code>Dec 22, 202608:26 PM</code></li>
+    <li><a href="News/2026-12-22/256572-256572.md"><b>ගාල්ල උසස් තාක්ෂණ ආයතනයේ සිසු ගැටුමක් - 07ක් රෝහලට</b></a> <code>Dec 22, 202608:10 PM</code></li>
+    <li><a href="News/2026-12-22/256570-256570.md"><b>විදේශ සේවා කාර්යාංශයේ ස්වයං ලියාපදිංචි කවුළුව දෙසැම්බර් 26 වසා තැබෙයි</b></a> <code>Dec 22, 202607:16 PM</code></li>
+    <li><a href="News/2026-12-22/256569-2027-NSO.md"><b>2027 පළමු කාර්තුවේ විදුලි ගාස්තු සංශෝධනයට අදාළ NSO යෝජනාවලිය උපයෝගීතා කොමිසමට</b></a> <code>Dec 22, 202607:05 PM</code></li>
+    <li><a href="News/2026-12-22/256566-667166-24.md"><b>වැඩිහිටියන් 667,166 කට දෙසැම්බර් මස වැඩිහිටි දීමනාව ගෙවීම 24 වන දා සිට</b></a> <code>Dec 22, 202605:59 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-23/256580-256580.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256580/MediaFile_20261223_010313_227.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/256594-256594.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256594/MediaFile_20261223_044603_539.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උඳුවප් පුර පසළොස්වක පොහොය අදයි</h2>
+<h2>නත්තල් නිවාඩුවේ වහල මත ස්ථාපිත සූර්ය විදුලි බලාගාර තාවකාලිකව විසන්ධි කිරීමට තීරණයක්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/256580-256580.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/256594-256594.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/256581-256581.md"><b>ජීව පතරොම් තොගයක් කොම්පඤ්ඤවීදියේ - අයෙක් අත්අඩංගුවට</b></a> <code>Dec 23, 202606:35 AM</code></li>
-    <li><a href="News/2026-12-23/256579-256579.md"><b>අද සවස 2න් පසුව තැනින් තැන වැසි</b></a> <code>Dec 23, 202606:20 AM</code></li>
-    <li><a href="News/2026-12-22/256578-CERT.md"><b>උත්සව සමයේ අන්තර්ජාල වංචාවල අවදානම ඉහළයි - CERT</b></a> <code>Dec 22, 202610:28 PM</code></li>
-    <li><a href="News/2026-12-22/256577-256577.md"><b>පළමු විස්සයි විස්ස තරගයෙන් ඉන්දියාවට කඩුලු 5ක ජයක්</b></a> <code>Dec 22, 202610:12 PM</code></li>
-    <li><a href="News/2026-12-22/256576-256576.md"><b>ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස්වරයා ලෙස ශ්‍රී අරින්දම් බග්චි පත් කෙරේ</b></a> <code>Dec 22, 202610:01 PM</code></li>
+    <li><a href="News/2026-12-23/256580-256580.md"><b>උඳුවප් පුර පසළොස්වක පොහොය අදයි</b></a> <code>Dec 23, 202606:22 AM</code></li>
+    <li><a href="News/2026-12-23/256599-256599.md"><b>අට වසරකට පසු අද උදාවෙන සුපිරි සඳ</b></a> <code>Dec 23, 202612:30 PM</code></li>
+    <li><a href="News/2026-12-23/256598-256598.md"><b>මාර්ග කිහිපයක රථවාහන සීමා කිරීමක් ගැන පොලීසියෙන් දැනුම්දීමක්  </b></a> <code>Dec 23, 202611:38 AM</code></li>
+    <li><a href="News/2026-12-23/256595-256595.md"><b>මුහුදු යන අයට කාලගුණයෙන් නිවේදනයක්</b></a> <code>Dec 23, 202611:07 AM</code></li>
+    <li><a href="News/2026-12-23/256592-256592.md"><b>නව අධ්‍යාපන ප්‍රතිසංස්කරණ ගැන ලංකා ගුරු සංගමයෙන් ප්‍රකාශයක්</b></a> <code>Dec 23, 202608:53 AM</code></li>
   </ul>
 </details>
 

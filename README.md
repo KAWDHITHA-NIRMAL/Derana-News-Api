@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-22/256571-256571.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256571/MediaFile_20261222_142253_789.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/256580-256580.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256580/MediaFile_20261223_010313_227.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මන්ත්‍රී විශ්‍රාම වැටුප ගැන චිත්‍රසිරි කමිටුවෙන් නිර්දේශ</h2>
+<h2>උඳුවප් පුර පසළොස්වක පොහොය අදයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-22/256571-256571.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/256580-256580.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-23/256581-256581.md"><b>ජීව පතරොම් තොගයක් කොම්පඤ්ඤවීදියේ - අයෙක් අත්අඩංගුවට</b></a> <code>Dec 23, 202606:35 AM</code></li>
+    <li><a href="News/2026-12-23/256579-256579.md"><b>අද සවස 2න් පසුව තැනින් තැන වැසි</b></a> <code>Dec 23, 202606:20 AM</code></li>
     <li><a href="News/2026-12-22/256578-CERT.md"><b>උත්සව සමයේ අන්තර්ජාල වංචාවල අවදානම ඉහළයි - CERT</b></a> <code>Dec 22, 202610:28 PM</code></li>
     <li><a href="News/2026-12-22/256577-256577.md"><b>පළමු විස්සයි විස්ස තරගයෙන් ඉන්දියාවට කඩුලු 5ක ජයක්</b></a> <code>Dec 22, 202610:12 PM</code></li>
     <li><a href="News/2026-12-22/256576-256576.md"><b>ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස්වරයා ලෙස ශ්‍රී අරින්දම් බග්චි පත් කෙරේ</b></a> <code>Dec 22, 202610:01 PM</code></li>
-    <li><a href="News/2026-12-22/256575-Rebuilding-Sri-Lanka.md"><b>Rebuilding Sri Lanka කාර්ය සාධක බලකාය රැස්වෙයි</b></a> <code>Dec 22, 202609:43 PM</code></li>
-    <li><a href="News/2026-12-22/256573-Online.md"><b>උසස් පෙළ විභාගයයේ සහතික පත්‍ර නිකුත් කිරීම Online මගින් විතරයි</b></a> <code>Dec 22, 202608:26 PM</code></li>
   </ul>
 </details>
 

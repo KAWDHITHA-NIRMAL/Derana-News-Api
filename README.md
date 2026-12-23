@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-23/256594-256594.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256594/MediaFile_20261223_044603_539.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/256612-90000.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256612/MediaFile_20261223_133025_586.webp" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නත්තල් නිවාඩුවේ වහල මත ස්ථාපිත සූර්ය විදුලි බලාගාර තාවකාලිකව විසන්ධි කිරීමට තීරණයක්</h2>
+<h2>දෛනිකව ගෑස් සිලින්ඩර් 90,000ක් වෙළෙඳපොළට - ලිට්‍රෝ </h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/256594-256594.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/256612-90000.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <br>
   <ul>
     <li><a href="News/2026-12-23/256580-256580.md"><b>උඳුවප් පුර පසළොස්වක පොහොය අදයි</b></a> <code>Dec 23, 202606:22 AM</code></li>
-    <li><a href="News/2026-12-23/256599-256599.md"><b>අට වසරකට පසු අද උදාවෙන සුපිරි සඳ</b></a> <code>Dec 23, 202612:30 PM</code></li>
-    <li><a href="News/2026-12-23/256598-256598.md"><b>මාර්ග කිහිපයක රථවාහන සීමා කිරීමක් ගැන පොලීසියෙන් දැනුම්දීමක්  </b></a> <code>Dec 23, 202611:38 AM</code></li>
-    <li><a href="News/2026-12-23/256595-256595.md"><b>මුහුදු යන අයට කාලගුණයෙන් නිවේදනයක්</b></a> <code>Dec 23, 202611:07 AM</code></li>
-    <li><a href="News/2026-12-23/256592-256592.md"><b>නව අධ්‍යාපන ප්‍රතිසංස්කරණ ගැන ලංකා ගුරු සංගමයෙන් ප්‍රකාශයක්</b></a> <code>Dec 23, 202608:53 AM</code></li>
+    <li><a href="News/2026-12-23/256613-2027.md"><b>2027 ජනවාරි අග දක්වා ගෑස් තොග ඇති බවට ලාෆ්ස් සමාගමෙන් සහතිකයක්</b></a> <code>Dec 23, 202607:08 PM</code></li>
+    <li><a href="News/2026-12-23/256611-FTA-ETCA.md"><b>FTA සහ ETCA ඔස්සේ ඉන්දු - ලංකා ආර්ථික හවුල්කාරිත්වය ගැන සංවාදයක්</b></a> <code>Dec 23, 202606:28 PM</code></li>
+    <li><a href="News/2026-12-23/256610-256610.md"><b>එල් නිනෝ තත්ත්වය ජනවාරියේ දී උපරිම තීව්‍රතාවට</b></a> <code>Dec 23, 202605:54 PM</code></li>
+    <li><a href="News/2026-12-23/256609-256609.md"><b>වසර 67කට පසු එංගලන්තයේ දෙන්නෙක් අංක එකට</b></a> <code>Dec 23, 202605:12 PM</code></li>
   </ul>
 </details>
 

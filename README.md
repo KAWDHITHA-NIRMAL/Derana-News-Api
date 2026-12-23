@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-23/256612-90000.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256612/MediaFile_20261223_133025_586.webp" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/256620-256620.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256620/MediaFile_20261223_174940_405.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දෛනිකව ගෑස් සිලින්ඩර් 90,000ක් වෙළෙඳපොළට - ලිට්‍රෝ </h2>
+<h2>කලුබෝවිල සරණංකර පාරේ වෙඩිතැබීමක් - ත්‍රීරෝද රථ රියදුරෙකුට තුවාල</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/256612-90000.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/256620-256620.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/256580-256580.md"><b>උඳුවප් පුර පසළොස්වක පොහොය අදයි</b></a> <code>Dec 23, 202606:22 AM</code></li>
+    <li><a href="News/2026-12-23/256619-256619.md"><b>නාවින්න මහජන ක්‍රීඩාංගණය ජනතා අයිතියට - කසළ කන්දක් වෙන්න ගිය භූමියක්</b></a> <code>Dec 23, 202610:40 PM</code></li>
+    <li><a href="News/2026-12-23/256618-WHO.md"><b>WHO දකුණු ආසියානු කලාපීය නායකත්ව තරගයට ශ්‍රී ලංකාවෙන් වෛද්‍ය අනිල් ජාසිංහ</b></a> <code>Dec 23, 202609:52 PM</code></li>
+    <li><a href="News/2026-12-23/256617-256617.md"><b>නත්තල සහ අවුරුදු උදාව නිමිත්තෙන් කොළඹ හා ගාලු මුවදොර ආශ්‍රිතව විශේෂ රථවාහන සැලැස්මක්</b></a> <code>Dec 23, 202609:40 PM</code></li>
+    <li><a href="News/2026-12-23/256615-256615.md"><b>කමිඳුට සද්දෙ දැමූ නමන් ධීර්ට දඩ</b></a> <code>Dec 23, 202608:42 PM</code></li>
     <li><a href="News/2026-12-23/256613-2027.md"><b>2027 ජනවාරි අග දක්වා ගෑස් තොග ඇති බවට ලාෆ්ස් සමාගමෙන් සහතිකයක්</b></a> <code>Dec 23, 202607:08 PM</code></li>
-    <li><a href="News/2026-12-23/256611-FTA-ETCA.md"><b>FTA සහ ETCA ඔස්සේ ඉන්දු - ලංකා ආර්ථික හවුල්කාරිත්වය ගැන සංවාදයක්</b></a> <code>Dec 23, 202606:28 PM</code></li>
-    <li><a href="News/2026-12-23/256610-256610.md"><b>එල් නිනෝ තත්ත්වය ජනවාරියේ දී උපරිම තීව්‍රතාවට</b></a> <code>Dec 23, 202605:54 PM</code></li>
-    <li><a href="News/2026-12-23/256609-256609.md"><b>වසර 67කට පසු එංගලන්තයේ දෙන්නෙක් අංක එකට</b></a> <code>Dec 23, 202605:12 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-24/256621-256621.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256621/MediaFile_20261224_002033_183.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/256646-256646.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256646/MediaFile_20261224_062619_316.png" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අදත් ප්‍රදේශ කිහිපයකට සවස 2න් පසු තැන තැන වැසි </h2>
+<h2>අද සවස 5 සිට කොළඹට විශේෂ රථ වාහන සැලැස්මක්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-24/256621-256621.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/256646-256646.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/256620-256620.md"><b>කලුබෝවිල සරණංකර පාරේ වෙඩිතැබීමක් - ත්‍රීරෝද රථ රියදුරෙකුට තුවාල</b></a> <code>Dec 23, 202611:11 PM</code></li>
-    <li><a href="News/2026-12-23/256619-256619.md"><b>නාවින්න මහජන ක්‍රීඩාංගණය ජනතා අයිතියට - කසළ කන්දක් වෙන්න ගිය භූමියක්</b></a> <code>Dec 23, 202610:40 PM</code></li>
-    <li><a href="News/2026-12-23/256618-WHO.md"><b>WHO දකුණු ආසියානු කලාපීය නායකත්ව තරගයට ශ්‍රී ලංකාවෙන් වෛද්‍ය අනිල් ජාසිංහ</b></a> <code>Dec 23, 202609:52 PM</code></li>
-    <li><a href="News/2026-12-23/256617-256617.md"><b>නත්තල සහ අවුරුදු උදාව නිමිත්තෙන් කොළඹ හා ගාලු මුවදොර ආශ්‍රිතව විශේෂ රථවාහන සැලැස්මක්</b></a> <code>Dec 23, 202609:40 PM</code></li>
-    <li><a href="News/2026-12-23/256615-256615.md"><b>කමිඳුට සද්දෙ දැමූ නමන් ධීර්ට දඩ</b></a> <code>Dec 23, 202608:42 PM</code></li>
+    <li><a href="News/2026-12-24/256644-69-11-Positive.md"><b>ගාලුමුවදොර ආශ්‍රිතව සිදුකළ හදිසි බීමත් රියදුරු පරීක්ෂාවේ දී 69කින්  11ක් Positive</b></a> <code>Dec 24, 202611:36 AM</code></li>
+    <li><a href="News/2026-12-24/256643-256643.md"><b>උත්සව සමයේ නුවරඑළියේ සංචාරය කරන අයට කාලගුණයෙන් දැනුම්දීමක්</b></a> <code>Dec 24, 202611:30 AM</code></li>
+    <li><a href="News/2026-12-24/256642-256642.md"><b>කළුබෝවිල වෙඩිතැබීමෙන් තුවාල ලැබූ ත්‍රීරෝද රථ රියදුරු මරුට</b></a> <code>Dec 24, 202610:43 AM</code></li>
+    <li><a href="News/2026-12-24/256641-256641.md"><b>ඉන්දියාවෙන් මෙරටට පටවන්න ගිය කොකේන් කිලෝ 10ක ජාවාරමක් කොටු වෙයි</b></a> <code>Dec 24, 202610:26 AM</code></li>
+    <li><a href="News/2026-12-24/256640-256640.md"><b>ආබාධ සහිත පුද්ගලයන්ගේ අයිතිවාසිකම් සුරක්ෂිත කිරීමට නව නීති</b></a> <code>Dec 24, 202610:24 AM</code></li>
   </ul>
 </details>
 

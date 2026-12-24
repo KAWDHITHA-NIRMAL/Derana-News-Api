@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-24/256646-256646.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256646/MediaFile_20261224_062619_316.png" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/256661-256661.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256661/MediaFile_20261224_111151_048.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද සවස 5 සිට කොළඹට විශේෂ රථ වාහන සැලැස්මක්</h2>
+<h2>''ඉන්දියාව සහ ශ්‍රී ලංකාව යා කරන පාලමක් ගැන කිසිදු සාකච්ඡාවක් නැහැ'' - අමාත්‍ය නලින්ද</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-24/256646-256646.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/256661-256661.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-24/256644-69-11-Positive.md"><b>ගාලුමුවදොර ආශ්‍රිතව සිදුකළ හදිසි බීමත් රියදුරු පරීක්ෂාවේ දී 69කින්  11ක් Positive</b></a> <code>Dec 24, 202611:36 AM</code></li>
-    <li><a href="News/2026-12-24/256643-256643.md"><b>උත්සව සමයේ නුවරඑළියේ සංචාරය කරන අයට කාලගුණයෙන් දැනුම්දීමක්</b></a> <code>Dec 24, 202611:30 AM</code></li>
-    <li><a href="News/2026-12-24/256642-256642.md"><b>කළුබෝවිල වෙඩිතැබීමෙන් තුවාල ලැබූ ත්‍රීරෝද රථ රියදුරු මරුට</b></a> <code>Dec 24, 202610:43 AM</code></li>
-    <li><a href="News/2026-12-24/256641-256641.md"><b>ඉන්දියාවෙන් මෙරටට පටවන්න ගිය කොකේන් කිලෝ 10ක ජාවාරමක් කොටු වෙයි</b></a> <code>Dec 24, 202610:26 AM</code></li>
-    <li><a href="News/2026-12-24/256640-256640.md"><b>ආබාධ සහිත පුද්ගලයන්ගේ අයිතිවාසිකම් සුරක්ෂිත කිරීමට නව නීති</b></a> <code>Dec 24, 202610:24 AM</code></li>
+    <li><a href="News/2026-12-24/256668-256668.md"><b>පොහොසත් රටක් යනු මුදල්වලින් නොව මනුස්සකමින් පිරුණු රටක් බව අධිකරණ ඇමති කියයි</b></a> <code>Dec 24, 202607:07 PM</code></li>
+    <li><a href="News/2026-12-24/256667-256667.md"><b>මෙරට ඉදිකිරීම් ක්ෂේත්‍රයේ පුරෝගාමී ව්‍යවසායක  එල්. එච්. පියසේන අභාවප්‍රාප්ත වෙයි</b></a> <code>Dec 24, 202606:37 PM</code></li>
+    <li><a href="News/2026-12-24/256666-T20.md"><b>තීරණාත්මක  දෙවැනි T20 තරගයේ කාසියේ වාසිය ශ්‍රී ලංකාවට</b></a> <code>Dec 24, 202606:34 PM</code></li>
+    <li><a href="News/2026-12-24/256665-256665.md"><b>උත්සව සමයේ මගීන් ගසාකන වෙළෙඳුන්ට එරෙහිව දැඩි නීතිමය පියවර</b></a> <code>Dec 24, 202605:55 PM</code></li>
+    <li><a href="News/2026-12-24/256663-256663.md"><b>උපුල්වෙහෙර මහාසෑය සංරක්ෂණයට සති දෙකක් ඇතුළත කමිටුවක් - බුද්ධශාසන නියෝජ්‍ය ඇමති</b></a> <code>Dec 24, 202605:25 PM</code></li>
   </ul>
 </details>
 

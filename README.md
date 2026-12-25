@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-24/256672-256672.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256672/MediaFile_20261224_160254_257.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-25/256676-256676.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256676/MediaFile_20261225_012447_895.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජාතික ජල ශාස්ත්‍රීය කාර්යාලය සහ නාවික හමුදා ජල ශාස්ත්‍රීය සේවය නව පරිශ්‍රයකට</h2>
+<h2>සෑම දරුවෙකුම ආදරයෙන් භාරගෙන ඔවුන් යහපත් ජීවිත ගත කරන්නන් බවට පත්කිරීම සෑමදෙනාම කැපවිය යුතුයි - කාදිනල්</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-24/256672-256672.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-25/256676-256676.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-24/256675-256675.md"><b>ඉන්දියාවට එරෙහි විස්සයි20 සටනත් ශ්‍රී ලංකාව පරදී</b></a> <code>Dec 24, 202610:49 PM</code></li>
-    <li><a href="News/2026-12-24/256674-256674.md"><b>ආයතනික ප්‍රතිසංස්කරණ සහ විගමනික ශ්‍රමික සුබසාධනය ශක්තිමත් කිරීමට විදේශ සේවා නියුක්ති කාර්යාංශයෙන් නව පියවර</b></a> <code>Dec 24, 202610:26 PM</code></li>
-    <li><a href="News/2026-12-24/256673-256673.md"><b>කසකස්තාන සංචාරකයන් රැගත් ගුවන් යානයක් ශ්‍රී ලංකාවට</b></a> <code>Dec 24, 202609:48 PM</code></li>
-    <li><a href="News/2026-12-24/256671-192.md"><b>ශ්‍රී ලංකාවට ලකුණු 192ක ඉලක්කයක්</b></a> <code>Dec 24, 202608:52 PM</code></li>
-    <li><a href="News/2026-12-24/256670-256670.md"><b>සහස්පුර සහ කොහුවල ඝාතන ගැන තවත් තොරතුරු හෙළිවෙයි</b></a> <code>Dec 24, 202608:48 PM</code></li>
+    <li><a href="News/2026-12-25/256678-256678.md"><b>''ජනතාව අත්විදින දුෂ්කරතා දරාගැනීමේදී ක්‍රිස්තුස් වහන්සේගේ ජීවන චරිතය ආදර්ශයට ගත යුතුයි'' ජනපති</b></a> <code>Dec 25, 202607:07 AM</code></li>
+    <li><a href="News/2026-12-25/256683-256683.md"><b>කන්ටේනර් රථයක් පාරෙන් ඉවතට පැන යක්කලදී අනතුරක් - කොළඹ දෙසට එක් මංතීරුවක් අවහිර වෙයි</b></a> <code>Dec 25, 202608:58 AM</code></li>
+    <li><a href="News/2026-12-25/256677-256677.md"><b>"නත්තලේ සාමය ලොව පුරා පැතිරේවා" - පාප් වහන්සේ</b></a> <code>Dec 25, 202608:26 AM</code></li>
+    <li><a href="News/2026-12-25/256682-256682.md"><b>දිවයින පුරා දේවස්ථානවලට විශේෂ පොලිස් ආරක්ෂාවක් - කොළඹ නගරය සහ ගාලුමුවදොර ආශ්‍රිත විශේෂ රථවාහන සැලැස්ම අදත්</b></a> <code>Dec 25, 202608:19 AM</code></li>
+    <li><a href="News/2026-12-25/256681-100.md"><b>ප්‍රදේශ කිහිපයකට මි.මී. 100 ඉක්මවූ තද වැසි</b></a> <code>Dec 25, 202607:38 AM</code></li>
   </ul>
 </details>
 

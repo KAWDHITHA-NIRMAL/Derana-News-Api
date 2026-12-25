@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-25/256697-100.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256697/MediaFile_20261225_105117_635.png" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-25/256704-256704.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256704/MediaFile_20261225_164028_745.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද රෑට නැගෙනහිර, නුවරඑළිය, මාතලේ සහ  පොළොන්නරුවට මි.මී. 100ක වැස්සක්</h2>
+<h2>මහවැලි ගඟ ආශ්‍රිත පහත්බිම්වලට ගංවතුර අනතුරු ඇඟවීමක්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-25/256697-100.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-25/256704-256704.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-25/256676-256676.md"><b>සෑම දරුවෙකුම ආදරයෙන් භාරගෙන ඔවුන් යහපත් ජීවිත ගත කරන්නන් බවට පත්කිරීම සෑමදෙනාම කැපවිය යුතුයි - කාදිනල්</b></a> <code>Dec 25, 202606:38 AM</code></li>
-    <li><a href="News/2026-12-25/256696-256696.md"><b>ආනන්ද විජේපාල ප්‍රකාශ කළැයි වාර්තා වූ පුවත සම්බන්ධයෙන් විමර්ශනයක්</b></a> <code>Dec 25, 202604:14 PM</code></li>
-    <li><a href="News/2026-12-25/256695-256695.md"><b>ඊශ්‍රායලයේ රැකියා දෙන බව කියා මුදල් වංචා කළ කාන්තාවන් දෙදෙනෙක් අත්අඩංගුවට</b></a> <code>Dec 25, 202603:46 PM</code></li>
-    <li><a href="News/2026-12-25/256694-256694.md"><b>මහනුවර, නුවරඑළිය සහ බදුල්ලට නායයාමේ පූර්ව අනතුරු ඇඟවීම්</b></a> <code>Dec 25, 202603:02 PM</code></li>
-    <li><a href="News/2026-12-25/256693-256693.md"><b>නීති විරෝධී ඖෂධ පෙති තොගයක් සමග සැකකරුවෙකු පුල්මුඩේදී කොටුවෙයි</b></a> <code>Dec 25, 202602:31 PM</code></li>
+    <li><a href="News/2026-12-25/256702-5012.md"><b>මිනිස් පරිභෝජනයට නුසුදුසු ආහාර අලෙවි කළ වෙළෙඳ ආයතන 5,012කට නඩු</b></a> <code>Dec 25, 202608:28 PM</code></li>
+    <li><a href="News/2026-12-25/256701-256701.md"><b>ආන්දෝලනයට තුඩු දුන් අරිසිමලේ සම්පූර්ණ කතාව</b></a> <code>Dec 25, 202608:10 PM</code></li>
+    <li><a href="News/2026-12-25/256699-256699.md"><b>දිනක් තුළ මෙරට අධිවේගී මාර්ගවල ආදායම කෝටි 06කට ආසන්න වෙයි</b></a> <code>Dec 25, 202606:00 PM</code></li>
+    <li><a href="News/2026-12-25/256698-256698.md"><b>කෝටි තුනකට අධික කොකේන් සමග සැකකරුවෙක් අත්අඩංගුවට</b></a> <code>Dec 25, 202604:45 PM</code></li>
+    <li><a href="News/2026-12-25/256697-100.md"><b>අද රෑට නැගෙනහිර, නුවරඑළිය, මාතලේ සහ  පොළොන්නරුවට මි.මී. 100ක වැස්සක්</b></a> <code>Dec 25, 202604:21 PM</code></li>
   </ul>
 </details>
 

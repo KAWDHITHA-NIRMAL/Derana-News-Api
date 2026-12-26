@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-25/256704-256704.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256704/MediaFile_20261225_164028_745.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-26/256706-22-925.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256706/MediaFile_20261226_005521_895.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මහවැලි ගඟ ආශ්‍රිත පහත්බිම්වලට ගංවතුර අනතුරු ඇඟවීමක්</h2>
+<h2>සුනාමියට වසර 22ක් - අද පෙරවරු 9.25ට විනාඩි දෙකක නිශ්ශබ්දතාවක් </h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-25&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-26&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-25/256704-256704.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-26/256706-22-925.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-26/256708-256708.md"><b>සේනානායක සමුද්‍රයේ වාන් දොරටු පහක් විවෘත කිරීමට තීරණය කරයි</b></a> <code>Dec 26, 202607:04 AM</code></li>
+    <li><a href="News/2026-12-26/256707-256707.md"><b>වෑන් - ත්‍රීවිල් අනතුරෙන් කුඩා දැරියක් මරුට</b></a> <code>Dec 26, 202606:37 AM</code></li>
+    <li><a href="News/2026-12-26/256705-256705.md"><b>ප්‍රදේශ කිහිපයකට මිලිමීටර් 50ක තරමක තද වැසි</b></a> <code>Dec 26, 202606:16 AM</code></li>
+    <li><a href="News/2026-12-25/256704-256704.md"><b>මහවැලි ගඟ ආශ්‍රිත පහත්බිම්වලට ගංවතුර අනතුරු ඇඟවීමක්</b></a> <code>Dec 25, 202610:10 PM</code></li>
     <li><a href="News/2026-12-25/256702-5012.md"><b>මිනිස් පරිභෝජනයට නුසුදුසු ආහාර අලෙවි කළ වෙළෙඳ ආයතන 5,012කට නඩු</b></a> <code>Dec 25, 202608:28 PM</code></li>
-    <li><a href="News/2026-12-25/256701-256701.md"><b>ආන්දෝලනයට තුඩු දුන් අරිසිමලේ සම්පූර්ණ කතාව</b></a> <code>Dec 25, 202608:10 PM</code></li>
-    <li><a href="News/2026-12-25/256699-256699.md"><b>දිනක් තුළ මෙරට අධිවේගී මාර්ගවල ආදායම කෝටි 06කට ආසන්න වෙයි</b></a> <code>Dec 25, 202606:00 PM</code></li>
-    <li><a href="News/2026-12-25/256698-256698.md"><b>කෝටි තුනකට අධික කොකේන් සමග සැකකරුවෙක් අත්අඩංගුවට</b></a> <code>Dec 25, 202604:45 PM</code></li>
-    <li><a href="News/2026-12-25/256697-100.md"><b>අද රෑට නැගෙනහිර, නුවරඑළිය, මාතලේ සහ  පොළොන්නරුවට මි.මී. 100ක වැස්සක්</b></a> <code>Dec 25, 202604:21 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-26/256706-22-925.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256706/MediaFile_20261226_005521_895.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-26/256716-256716.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256716/MediaFile_20261226_080206_902.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>සුනාමියට වසර 22ක් - අද පෙරවරු 9.25ට විනාඩි දෙකක නිශ්ශබ්දතාවක් </h2>
+<h2>සුනාමියෙන් අතුරුදන් වූ දියණිය වෙනුවෙන් අවුරුදු 22ක් බලාසිටින මව</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-26&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-26/256706-22-925.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-26/256716-256716.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-26/256708-256708.md"><b>සේනානායක සමුද්‍රයේ වාන් දොරටු පහක් විවෘත කිරීමට තීරණය කරයි</b></a> <code>Dec 26, 202607:04 AM</code></li>
-    <li><a href="News/2026-12-26/256707-256707.md"><b>වෑන් - ත්‍රීවිල් අනතුරෙන් කුඩා දැරියක් මරුට</b></a> <code>Dec 26, 202606:37 AM</code></li>
-    <li><a href="News/2026-12-26/256705-256705.md"><b>ප්‍රදේශ කිහිපයකට මිලිමීටර් 50ක තරමක තද වැසි</b></a> <code>Dec 26, 202606:16 AM</code></li>
-    <li><a href="News/2026-12-25/256704-256704.md"><b>මහවැලි ගඟ ආශ්‍රිත පහත්බිම්වලට ගංවතුර අනතුරු ඇඟවීමක්</b></a> <code>Dec 25, 202610:10 PM</code></li>
-    <li><a href="News/2026-12-25/256702-5012.md"><b>මිනිස් පරිභෝජනයට නුසුදුසු ආහාර අලෙවි කළ වෙළෙඳ ආයතන 5,012කට නඩු</b></a> <code>Dec 25, 202608:28 PM</code></li>
+    <li><a href="News/2026-12-26/256715-256715.md"><b>ෂෙයික් හසීනා දෙසැ: 28 බංග්ලාදේශයට පැමිණෙන බවට නිවේදනයක්</b></a> <code>Dec 26, 202612:41 PM</code></li>
+    <li><a href="News/2026-12-26/256713-256713.md"><b>සුනාමියෙන් මිය ගිය ජනතාව පැරෑලියේදී සිහි කෙරේ</b></a> <code>Dec 26, 202611:19 AM</code></li>
+    <li><a href="News/2026-12-26/256712-256712.md"><b>කිරින්ද මුහුදට බිලි වෙන්න ගිය වන අලියෙකු නාවික හමුදාව බේරා ගනී</b></a> <code>Dec 26, 202610:58 AM</code></li>
+    <li><a href="News/2026-12-26/256711-256711.md"><b>රුදුරු සුනාමිය සිහි කරමින් රටම විනාඩි දෙකක් නිහඬ වෙයි</b></a> <code>Dec 26, 202609:51 AM</code></li>
+    <li><a href="News/2026-12-26/256710-256710.md"><b>ඉන්දුනීසියාවේ රික්ටර් මාපක 5.5ක ප්‍රබලත්වයෙන් යුත් භූ කම්පනයක්</b></a> <code>Dec 26, 202608:47 AM</code></li>
   </ul>
 </details>
 

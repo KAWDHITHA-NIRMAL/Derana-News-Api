@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-26/256730-256730.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256730/MediaFile_20261226_151302_142.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-27/256737-256737.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256737/MediaFile_20261227_014044_685.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අඹේපුස්ස සහ මීරිගම අතරදී දුම්රියක් පීලි පනියි</h2>
+<h2>කෙරවලපිටිය ගෑස් පර්යන්තය ඉරිදා දිනවල වසා තැබෙන හේතුව ලිට්‍රෝ සභාපති කියයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-26&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-26/256730-256730.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/256737-256737.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-27/256736-256736.md"><b>රාමේෂ්වරම් – තලෙයිමන්නාරම පාලම ඉදිරියේදී  යථාර්ථයක් වෙයි - මනෝ ගනේෂන්</b></a> <code>Dec 27, 202606:51 AM</code></li>
+    <li><a href="News/2026-12-27/256735-256735.md"><b>ගාල්ල අවන්හලක් තුළ සිදුවූ ඝාතනයට අයෙකු අත්අඩංගුවට</b></a> <code>Dec 27, 202606:33 AM</code></li>
+    <li><a href="News/2026-12-27/256734-256734.md"><b>ප්‍රදේශ රැසකට අද මි.මී. 50ට වැඩි තරමක තද වැසි</b></a> <code>Dec 27, 202606:19 AM</code></li>
     <li><a href="News/2026-12-26/256733-600.md"><b>මහියංගනයේ ප්‍රදේශ කිහිපයකට හෙට ප.ව 6.00 දක්වා ජල සැපයුම අත්හිටුවයි</b></a> <code>Dec 26, 202610:25 PM</code></li>
     <li><a href="News/2026-12-26/256732-256732.md"><b>පස් කන්දක් කඩා වැටී පුද්ගලයෙකු ජීවිතක්ෂයට</b></a> <code>Dec 26, 202609:55 PM</code></li>
-    <li><a href="News/2026-12-26/256729-17-CID.md"><b>හොර පාරෙන් ගෙන ආ අධිධාරිතාවෙන් යුත් යතුරුපැදි 17ක් CID භාරයට</b></a> <code>Dec 26, 202608:22 PM</code></li>
-    <li><a href="News/2026-12-26/256728-256728.md"><b>රට තුළ ජාතිවාදී ගැටළු ඇතිවීමට රජය ඉඩලබා දෙන්නේ නෑ -  සුනිල් වටගල</b></a> <code>Dec 26, 202607:46 PM</code></li>
-    <li><a href="News/2026-12-26/256727-2027.md"><b>2027 පළමු කාර්තුවේ විදුලි ගාස්තු සංශෝධනය ගැන උපයෝගීතා කොමිසමේ සමාලෝචනය ඉදිරි සතියේ</b></a> <code>Dec 26, 202606:40 PM</code></li>
   </ul>
 </details>
 

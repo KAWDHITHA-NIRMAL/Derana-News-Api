@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-27/256768-2026-11.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256768/MediaFile_20261227_121640_133.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-27/256780-256780.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256780/MediaFile_20261227_162632_967.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>2026 මුල් මාස 11 තුළ දේශීය මූල්‍ය වෙළෙඳපොළ ස්ථාවරයි - අංශ කිහිපයක අවදානම් ඉහළට</h2>
+<h2>දෙහිවල වෙඩිතැබීමෙන් තුවාල ලැබූ කාන්තාව මරුට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-27/256768-2026-11.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/256780-256780.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,8 +42,8 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-27/256778-256778.md"><b>උත්සව සමයේ ප්‍රමිතියෙන් තොර භාණ්ඩ අලෙවි කළ වෙළෙඳසැල් රැසක් වටලයි</b></a> <code>Dec 27, 202608:57 PM</code></li>
-    <li><a href="News/2026-12-27/256777-260.md"><b>ඉන්දියාවෙන් ශ්‍රී ලංකාවට ලකුණු 260ක ඉලක්කයක්</b></a> <code>Dec 27, 202608:44 PM</code></li>
+    <li><a href="News/2026-12-27/256782-256782.md"><b>අවසන් විස්සයි20 තරගයෙන් ශ්‍රී ලංකාවට සටන්කාමී පරාජයක්</b></a> <code>Dec 27, 202610:44 PM</code></li>
+    <li><a href="News/2026-12-27/256779-256779.md"><b>දෙහිවල මල්වත්ත පාරේ වෙඩි තැබීමක්</b></a> <code>Dec 27, 202609:38 PM</code></li>
     <li><a href="News/2026-12-27/256776-256776.md"><b>කලවාන පොලිසිය ඉදිරිපිට පත්තු වූ වෙඩිල්ල - පොලිස් සැරයන් රිමාන්ඩ්</b></a> <code>Dec 27, 202607:40 PM</code></li>
     <li><a href="News/2026-12-27/256775-256775.md"><b>කුරුණෑගල ටියුෂන් සර්ගේ නිවසේ සිදුවූ කොල්ලය ගැන තවත් තොරතුරු හෙළිවෙයි</b></a> <code>Dec 27, 202607:25 PM</code></li>
     <li><a href="News/2026-12-27/256773-256773.md"><b>බැංකු ගාස්තු සඳහා මහ බැංකුවෙන් මාර්ගෝපදේශ මාලාවක්-ගාස්තු රහිත සේවා 12ක් ප්‍රකාශයට පත් කෙරේ</b></a> <code>Dec 27, 202606:57 PM</code></li>

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-27/256737-256737.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256737/MediaFile_20261227_014044_685.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-27/256750-256750.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256750/MediaFile_20261227_064458_895.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කෙරවලපිටිය ගෑස් පර්යන්තය ඉරිදා දිනවල වසා තැබෙන හේතුව ලිට්‍රෝ සභාපති කියයි</h2>
+<h2>දුරකථන ඇමතුමක හුටපටයෙන් පොලිස් සැරයන් කොස්තාපල්ට තැබූ වෙඩිල්ලේ තවත් තොරතුරු</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-27&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-27/256737-256737.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-27/256750-256750.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-27/256736-256736.md"><b>රාමේෂ්වරම් – තලෙයිමන්නාරම පාලම ඉදිරියේදී  යථාර්ථයක් වෙයි - මනෝ ගනේෂන්</b></a> <code>Dec 27, 202606:51 AM</code></li>
-    <li><a href="News/2026-12-27/256735-256735.md"><b>ගාල්ල අවන්හලක් තුළ සිදුවූ ඝාතනයට අයෙකු අත්අඩංගුවට</b></a> <code>Dec 27, 202606:33 AM</code></li>
-    <li><a href="News/2026-12-27/256734-256734.md"><b>ප්‍රදේශ රැසකට අද මි.මී. 50ට වැඩි තරමක තද වැසි</b></a> <code>Dec 27, 202606:19 AM</code></li>
-    <li><a href="News/2026-12-26/256733-600.md"><b>මහියංගනයේ ප්‍රදේශ කිහිපයකට හෙට ප.ව 6.00 දක්වා ජල සැපයුම අත්හිටුවයි</b></a> <code>Dec 26, 202610:25 PM</code></li>
-    <li><a href="News/2026-12-26/256732-256732.md"><b>පස් කන්දක් කඩා වැටී පුද්ගලයෙකු ජීවිතක්ෂයට</b></a> <code>Dec 26, 202609:55 PM</code></li>
+    <li><a href="News/2026-12-27/256757-256757.md"><b>නත්තල් සැමරීමට මත්ද්‍රව්‍ය රැගෙන නුවරඑළියට ගිය තරුණයින් 13ක් අත්අඩංගුවට</b></a> <code>Dec 27, 202602:01 PM</code></li>
+    <li><a href="News/2026-12-27/256756-256756.md"><b>ජනමාධ්‍ය අමාත්‍යාංශයේ ඇතිවූ ගින්න ගැන නියෝජ්‍ය ඇමති කියන කතාව</b></a> <code>Dec 27, 202601:59 PM</code></li>
+    <li><a href="News/2026-12-27/256754-256754.md"><b>ප්‍රකට ටියුෂන් ගුරුවරයෙකුගේ නිවසට හොරු පනී - කෝටි ගාණක දේපොළ කොල්ලකයි  </b></a> <code>Dec 27, 202601:35 PM</code></li>
+    <li><a href="News/2026-12-27/256753-256753.md"><b>ආබාධ හේතුවෙන් අද තරගයට දුෂ්මන්ත සහ බිනුර ප්‍රනාන්දු නෑ</b></a> <code>Dec 27, 202601:15 PM</code></li>
+    <li><a href="News/2026-12-27/256752-650.md"><b>වසරකට මෙරට දිය අනතුරුවලින් පුද්ගලයින් 650කට දිවි අහිමි වෙයි </b></a> <code>Dec 27, 202601:02 PM</code></li>
   </ul>
 </details>
 

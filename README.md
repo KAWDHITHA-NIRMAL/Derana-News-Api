@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-28/256786-256786.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256786/MediaFile_20261228_012214_858.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-28/256811-256811.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256811/MediaFile_20261228_110012_621.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මේ වසරේ ජාතික තලයේ ක්‍රීඩක ක්‍රීඩිකාවන් සිව්දෙනෙකු තහනම් උත්තේජක ලබා ගෙන ඇති බව තහවුරු වෙයි</h2>
+<h2>අධිවේගයේ බිහිසුණු අනතුරක්-අයෙකුට තුවාල-රථවාහන තදබදයකුත්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-28/256786-256786.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-28/256811-256811.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-28/256789-256789.md"><b>විදුලි පාරිභෝගිකයන්ගේ සංගමයෙන් ඉල්ලීමක්</b></a> <code>Dec 28, 202608:22 AM</code></li>
-    <li><a href="News/2026-12-28/256787-256787.md"><b>හලාවත ඝාතනයක්</b></a> <code>Dec 28, 202607:20 AM</code></li>
-    <li><a href="News/2026-12-28/256785-256785.md"><b>බිත්තර මිල ඉහළ යාමෙන් කේක් ඇතුළු බේකරි නිෂ්පාදන මිලත් ඉහළ යන ලකුණු</b></a> <code>Dec 28, 202606:41 AM</code></li>
-    <li><a href="News/2026-12-28/256784-256784.md"><b>ප්‍රදේශ කිහිපයකට මි.මී 50ට වැඩි තද වැසි</b></a> <code>Dec 28, 202605:44 AM</code></li>
-    <li><a href="News/2026-12-27/256782-256782.md"><b>අවසන් විස්සයි20 තරගයෙන් ශ්‍රී ලංකාවට සටන්කාමී පරාජයක්</b></a> <code>Dec 27, 202610:44 PM</code></li>
+    <li><a href="News/2026-12-28/256809-256809.md"><b>AI චිප් අපනයන සීමා කරන පනතට අත්සන් නොකරන බවට ට්‍රම්ප්ගෙන් ප්‍රකාශයක්</b></a> <code>Dec 28, 202604:02 PM</code></li>
+    <li><a href="News/2026-12-28/256807-2025-11.md"><b>2025ට සාපෙක්ෂව ගෙවුණු මාස 11ට ඇඟලුම් සහ තේ අපනයන ආදායම පහළට</b></a> <code>Dec 28, 202603:37 PM</code></li>
+    <li><a href="News/2026-12-28/256806-256806.md"><b>දරිද්‍රතා සටනේ අත්දැකීම් ශ්‍රී ලංකාව සමඟ බෙදා ගැනීමට චීනය සූදානම්</b></a> <code>Dec 28, 202603:10 PM</code></li>
+    <li><a href="News/2026-12-28/256805-256805.md"><b>දන්ත ශල්‍ය වෛද්‍ය උපාධිධාරීන් 69කට පත්වීම්</b></a> <code>Dec 28, 202603:02 PM</code></li>
+    <li><a href="News/2026-12-28/256803-256803.md"><b>හානියට පත් එලකට්ටුමඩු ජල ගැලීම් පාලන බැම්ම යථා තත්ත්වයට පත් කිරීම අඛණ්ඩව</b></a> <code>Dec 28, 202602:29 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-28/256811-256811.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256811/MediaFile_20261228_110012_621.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-28/256827-256827.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256827/MediaFile_20261228_160006_311.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අධිවේගයේ බිහිසුණු අනතුරක්-අයෙකුට තුවාල-රථවාහන තදබදයකුත්</h2>
+<h2>වෘත්තීය ක්‍රියාමාර්ගය හේතුවෙන් ගුවන් ගමන් අවලංගු කර නැහැ - ශ්‍රීලන්කන් ගුවන් සේවය කියයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-28/256811-256811.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-28/256827-256827.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-28/256809-256809.md"><b>AI චිප් අපනයන සීමා කරන පනතට අත්සන් නොකරන බවට ට්‍රම්ප්ගෙන් ප්‍රකාශයක්</b></a> <code>Dec 28, 202604:02 PM</code></li>
-    <li><a href="News/2026-12-28/256807-2025-11.md"><b>2025ට සාපෙක්ෂව ගෙවුණු මාස 11ට ඇඟලුම් සහ තේ අපනයන ආදායම පහළට</b></a> <code>Dec 28, 202603:37 PM</code></li>
-    <li><a href="News/2026-12-28/256806-256806.md"><b>දරිද්‍රතා සටනේ අත්දැකීම් ශ්‍රී ලංකාව සමඟ බෙදා ගැනීමට චීනය සූදානම්</b></a> <code>Dec 28, 202603:10 PM</code></li>
-    <li><a href="News/2026-12-28/256805-256805.md"><b>දන්ත ශල්‍ය වෛද්‍ය උපාධිධාරීන් 69කට පත්වීම්</b></a> <code>Dec 28, 202603:02 PM</code></li>
-    <li><a href="News/2026-12-28/256803-256803.md"><b>හානියට පත් එලකට්ටුමඩු ජල ගැලීම් පාලන බැම්ම යථා තත්ත්වයට පත් කිරීම අඛණ්ඩව</b></a> <code>Dec 28, 202602:29 PM</code></li>
+    <li><a href="News/2026-12-28/256830-LTTE-SLPP.md"><b>LTTEය ගැන බුද්ධි අංශ අවධානයෙන් සිටිය යුතුයි - SLPP</b></a> <code>Dec 28, 202610:25 PM</code></li>
+    <li><a href="News/2026-12-28/256828-256828.md"><b> සිමෙන්ති පැටවූ ලොරියක් කුඹුරු යායකට පෙරළී අනතුරක්</b></a> <code>Dec 28, 202609:51 PM</code></li>
+    <li><a href="News/2026-12-28/256826-256826.md"><b> පැමිණිල්ලක පිටපතක් ගන්න ගිය තමාට පොලීසියේදී පහරදුන් බවට බන්ධනාගාර ජේලර්වරයෙකුගෙන් චෝදනා...</b></a> <code>Dec 28, 202608:15 PM</code></li>
+    <li><a href="News/2026-12-28/256823-256823.md"><b>අයවැයෙන් ආබාධිත ප්‍රජාවට වෙන් කළ ප්‍රතිපාදන ගැන සාකච්ඡාවක්</b></a> <code>Dec 28, 202607:08 PM</code></li>
+    <li><a href="News/2026-12-28/256822-256822.md"><b>‘ගංජා ප්‍රදීප්’ගේ රු. කෝටි 11කට අධික දේපොළ ක්‍රියා විරහිත කෙරේ</b></a> <code>Dec 28, 202606:51 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-29/256832-100.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256832/MediaFile_20261229_001914_102.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-29/256861-256861.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256861/MediaFile_20261229_104333_252.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වැසි තත්ත්වයේ තරමක වර්ධනයක් - ප්‍රදේශ කිහිපයකට මි.මී 100 ඉක්මවූ වැසි</h2>
+<h2>වාර්ෂික බදු ආදායම් ඉලක්කය මාස 11කදී ඉක්මවයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-29/256832-100.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-29/256861-256861.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 

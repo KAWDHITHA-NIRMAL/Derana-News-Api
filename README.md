@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-28/256827-256827.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256827/MediaFile_20261228_160006_311.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-29/256832-100.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256832/MediaFile_20261229_001914_102.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වෘත්තීය ක්‍රියාමාර්ගය හේතුවෙන් ගුවන් ගමන් අවලංගු කර නැහැ - ශ්‍රීලන්කන් ගුවන් සේවය කියයි</h2>
+<h2>වැසි තත්ත්වයේ තරමක වර්ධනයක් - ප්‍රදේශ කිහිපයකට මි.මී 100 ඉක්මවූ වැසි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-28/256827-256827.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-29/256832-100.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-28/256830-LTTE-SLPP.md"><b>LTTEය ගැන බුද්ධි අංශ අවධානයෙන් සිටිය යුතුයි - SLPP</b></a> <code>Dec 28, 202610:25 PM</code></li>
-    <li><a href="News/2026-12-28/256828-256828.md"><b> සිමෙන්ති පැටවූ ලොරියක් කුඹුරු යායකට පෙරළී අනතුරක්</b></a> <code>Dec 28, 202609:51 PM</code></li>
-    <li><a href="News/2026-12-28/256826-256826.md"><b> පැමිණිල්ලක පිටපතක් ගන්න ගිය තමාට පොලීසියේදී පහරදුන් බවට බන්ධනාගාර ජේලර්වරයෙකුගෙන් චෝදනා...</b></a> <code>Dec 28, 202608:15 PM</code></li>
-    <li><a href="News/2026-12-28/256823-256823.md"><b>අයවැයෙන් ආබාධිත ප්‍රජාවට වෙන් කළ ප්‍රතිපාදන ගැන සාකච්ඡාවක්</b></a> <code>Dec 28, 202607:08 PM</code></li>
-    <li><a href="News/2026-12-28/256822-256822.md"><b>‘ගංජා ප්‍රදීප්’ගේ රු. කෝටි 11කට අධික දේපොළ ක්‍රියා විරහිත කෙරේ</b></a> <code>Dec 28, 202606:51 PM</code></li>
+    <li><a href="News/2026-12-29/256838-256838.md"><b>අමෙරිකානු ප්‍රහාරයෙන් පසු කියුබාවට ගුවන් ගමන් නවතී </b></a> <code>Dec 29, 202607:47 AM</code></li>
+    <li><a href="News/2026-12-29/256837-256837.md"><b>කියුබාව වෙනුවෙන් රුසියාව සහ චීනය පෙරට - UN ආරක්ෂක මණ්ඩලයේ හදිසි රැස්වීමක්</b></a> <code>Dec 29, 202607:06 AM</code></li>
+    <li><a href="News/2026-12-29/256835-256835.md"><b>කියුබාවට එල්ල කළ ප්‍රහාරය ජාත්‍යන්තර නීතිය උල්ලංඝනය කිරීමක් බව එ.ජා සංවිධානය කියයි</b></a> <code>Dec 29, 202606:35 AM</code></li>
+    <li><a href="News/2026-12-28/256829-256829.md"><b>කියුබාවට එල්ල කරන ප්‍රහාර තවදුරටත් ඉහළ යා හැකි බවට ට්‍රම්ප්ගෙන් තර්ජන</b></a> <code>Dec 28, 202610:05 PM</code></li>
+    <li><a href="News/2026-12-28/256824-256824.md"><b>කියුබාවේ සිටින අමෙරිකානුවන්ට එරට තානාපති කාර්යාලයෙන් නිවේදනයක් </b></a> <code>Dec 28, 202607:35 PM</code></li>
   </ul>
 </details>
 

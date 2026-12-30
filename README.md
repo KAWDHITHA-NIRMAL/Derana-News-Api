@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-29/256872-256872.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256872/MediaFile_20261229_145717_101.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/256878-256878.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256878/MediaFile_20261230_002907_176.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මත්ද්‍රව්‍ය ව්‍යසනය පරාජය කිරීමේදී රාජකාරියෙන් ඔබ්බට ගිය සමාජ වගකීමකින් සියලුදෙනා බැඳී සිටිනවා - ජනපති</h2>
+<h2>අදත් තැන් කිහිපයකට මි.මී 75 ඉක්මවූ තද වැසි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-29&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-29/256872-256872.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/256878-256878.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 

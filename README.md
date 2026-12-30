@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-30/256878-256878.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256878/MediaFile_20261230_002907_176.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/256898-256898.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256898/MediaFile_20261230_062718_516.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අදත් තැන් කිහිපයකට මි.මී 75 ඉක්මවූ තද වැසි</h2>
+<h2>කඩුවෙල නගරාධිපති රන්ජන් ජයලාල් ධුරයෙන් ඉල්ලා අස්වෙයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-30/256878-256878.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/256898-256898.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-30/256883-256883.md"><b>හවානා ප්‍රහාරය ගැන ලෝක බලවතුන්ගෙන් දැඩි විරෝධයක් - UN හදිසි රැස්වීම උණුසුම්</b></a> <code>Dec 30, 202606:37 AM</code></li>
     <li><a href="News/2026-12-29/256838-256838.md"><b>අමෙරිකානු ප්‍රහාරයෙන් පසු කියුබාවට ගුවන් ගමන් නවතී </b></a> <code>Dec 29, 202607:47 AM</code></li>
     <li><a href="News/2026-12-29/256837-256837.md"><b>කියුබාව වෙනුවෙන් රුසියාව සහ චීනය පෙරට - UN ආරක්ෂක මණ්ඩලයේ හදිසි රැස්වීමක්</b></a> <code>Dec 29, 202607:06 AM</code></li>
     <li><a href="News/2026-12-29/256835-256835.md"><b>කියුබාවට එල්ල කළ ප්‍රහාරය ජාත්‍යන්තර නීතිය උල්ලංඝනය කිරීමක් බව එ.ජා සංවිධානය කියයි</b></a> <code>Dec 29, 202606:35 AM</code></li>
     <li><a href="News/2026-12-28/256829-256829.md"><b>කියුබාවට එල්ල කරන ප්‍රහාර තවදුරටත් ඉහළ යා හැකි බවට ට්‍රම්ප්ගෙන් තර්ජන</b></a> <code>Dec 28, 202610:05 PM</code></li>
-    <li><a href="News/2026-12-28/256824-256824.md"><b>කියුබාවේ සිටින අමෙරිකානුවන්ට එරට තානාපති කාර්යාලයෙන් නිවේදනයක් </b></a> <code>Dec 28, 202607:35 PM</code></li>
   </ul>
 </details>
 

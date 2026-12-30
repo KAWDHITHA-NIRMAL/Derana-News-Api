@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-30/256915-256915.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256915/MediaFile_20261230_142149_887.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-30/256917-STF.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256917/MediaFile_20261230_160223_842.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගාල්ල, අම්බලන්වත්තේ වෙඩිතැබීමක් - කාන්තාවක් මරුට</h2>
+<h2>අම්බලන්වත්තේ වෙඩිතැබීමට ආ මෝටර්රථයේ රියදුරු දොඩන්දූවේදී STF අත්අඩංගුවට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-30&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-30/256915-256915.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-30/256917-STF.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-30/256913-CID.md"><b>'බඩෝවිට අසංක' අත්අඩංගුවට ගත් බව ජාත්‍යන්තර පොලිසිය CIDයට දැනුම්දෙයි</b></a> <code>Dec 30, 202606:42 PM</code></li>
-    <li><a href="News/2026-12-30/256912-100.md"><b>ලෝකේ පුරා මුදල් වංචා කළ චීන ජාතිකයින් 100කට වැඩි පිරිසක් මීගමුවෙන් අල්ලයි</b></a> <code>Dec 30, 202606:25 PM</code></li>
-    <li><a href="News/2026-12-30/256911-256911.md"><b>බලපත්‍ර නැතිව පුපුරණ ද්‍රව්‍ය ගබඩාවක් පවත්වාගෙන ගිය ඩී. වී. චානකගේ සොහොයුරා කොටු</b></a> <code>Dec 30, 202606:13 PM</code></li>
-    <li><a href="News/2026-12-30/256910-256910.md"><b>රාජසන්තක කළ ලොරියේ පොතෙන් වෙනත් ලොරියක් පැදවූ මහාධිකරණ සේවකයා කොටුවෙයි</b></a> <code>Dec 30, 202605:53 PM</code></li>
-    <li><a href="News/2026-12-30/256908-2027.md"><b>2027 සිට මෙරට ගෑස් සැපයුම යළි ඕමාන සමාගමටම </b></a> <code>Dec 30, 202605:29 PM</code></li>
+    <li><a href="News/2026-12-30/256920-18-8.md"><b>කුවේටයේ භූගත කාමරයකින් ගෘහ සේවිකාවන් 18ක් මුදාගනී -  ශ්‍රී ලාංකිකයෙකු ඇතුළු 8ක් අත්අඩංගුවට</b></a> <code>Dec 30, 202610:25 PM</code></li>
+    <li><a href="News/2026-12-30/256919-256919.md"><b>දෙහිවල වෛද්‍ය පාරේ නිවසකට වෙඩි ප්‍රහාරයක්</b></a> <code>Dec 30, 202610:06 PM</code></li>
+    <li><a href="News/2026-12-30/256918-787.md"><b>භාණ්ඩ ගෙන්වන මුවාවෙන් අ.ඩො. මිලියන 78.7ක් පැන්නූ සැකකරු රිමාන්ඩ්</b></a> <code>Dec 30, 202610:01 PM</code></li>
+    <li><a href="News/2026-12-30/256916-256916.md"><b>මත්ද්‍රව්‍ය මර්දනය මේ යුගයේ ඉටු කළ යුතු අත්හළ නොහැකි ජාතික වගකීමක් - ජනපති</b></a> <code>Dec 30, 202609:12 PM</code></li>
+    <li><a href="News/2026-12-30/256915-256915.md"><b>ගාල්ල, අම්බලන්වත්තේ වෙඩිතැබීමක් - කාන්තාවක් මරුට</b></a> <code>Dec 30, 202607:09 PM</code></li>
   </ul>
 </details>
 

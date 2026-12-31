@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2026-12-31/256922-1-2.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256922/MediaFile_20261231_005546_000.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-31/256939-256939.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256939/MediaFile_20261231_073632_856.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජනවාරි 1 සහ 2 කාලගුණ තත්ත්වය</h2>
+<h2>ජනවාරි මාසයට අදාළව ඉන්ධන මිලේ සංශෝධනයක් සිදුනොවෙයි</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-31/256922-1-2.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-31/256939-256939.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-31/256925-256925.md"><b>නිවසක් තුළ පිලිස්සී මියගිය කාන්තා මළසිරුරක්</b></a> <code>Dec 31, 202607:07 AM</code></li>
-    <li><a href="News/2026-12-31/256924-256924.md"><b>සංචාරක සේවා සපයන්නන්ට සුරාබදු බලපත්‍ර අලුත් කිරීමට අමතර සහන කාලයක්</b></a> <code>Dec 31, 202606:59 AM</code></li>
-    <li><a href="News/2026-12-31/256923-256923.md"><b>හොරණදී වෙඩිතබා සිදුකළ පුද්ගල ඝාතනයේ සැකකරුවන් දෙදෙනෙකු කොටු</b></a> <code>Dec 31, 202606:42 AM</code></li>
-    <li><a href="News/2026-12-30/256920-18-8.md"><b>කුවේටයේ භූගත කාමරයකින් ගෘහ සේවිකාවන් 18ක් මුදාගනී -  ශ්‍රී ලාංකිකයෙකු ඇතුළු 8ක් අත්අඩංගුවට</b></a> <code>Dec 30, 202610:25 PM</code></li>
-    <li><a href="News/2026-12-30/256919-256919.md"><b>දෙහිවල වෛද්‍ය පාරේ නිවසකට වෙඩි ප්‍රහාරයක්</b></a> <code>Dec 30, 202610:06 PM</code></li>
+    <li><a href="News/2026-12-31/256942-GSP-EU.md"><b>GSP+ සහනය ගැන අගමැතිනිය සහ මෙරට EU තානාපතිනිය අතර සාකච්ඡාවක</b></a> <code>Dec 31, 202601:46 PM</code></li>
+    <li><a href="News/2026-12-31/256941-256941.md"><b>පරිසර බලපත්‍ර නිකුත් කිරීම හෙට සිට මාර්ගගත ක්‍රමයට</b></a> <code>Dec 31, 202601:44 PM</code></li>
+    <li><a href="News/2026-12-31/256940-256940.md"><b>නව ගුවන් හමුදාපතිට සංකේතාත්මක යෂ්ටිය භාර දෙයි</b></a> <code>Dec 31, 202601:36 PM</code></li>
+    <li><a href="News/2026-12-31/256938-256938.md"><b>පොලීසියේ ජ්‍යෙෂ්ඨ නිලධරයන්ට සුබපැතීමට තුටු පඬුරු දුන්නොත් දැඩි පියවර -  පොලිස්පති</b></a> <code>Dec 31, 202612:48 PM</code></li>
+    <li><a href="News/2026-12-31/256937-256937.md"><b>ඉන්දියාවෙන් මත්ද්‍රව්‍ය ගෙන්වා ජාවාරම් කළ ඥානප්‍රකාසම් ජන. 13 දක්වා රිමාන්ඩ්</b></a> <code>Dec 31, 202612:24 PM</code></li>
   </ul>
 </details>
 

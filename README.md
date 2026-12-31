@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2026-12-31/256959-256959.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256959/MediaFile_20261231_130051_739.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/256967-2027.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256967/MediaFile_20261231_190912_664.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>වාහන ආනයන අධිභාරය අදින් අවසන් - 10% නව බද්දක් හෙට සිට</h2>
+<h2>2027 නව වසර උදාවෙයි</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-31&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-31/256959-256959.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/256967-2027.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2027-01-01/256968-256968.md"><b>තල්දෙන බන්ධනාගාරය අසල නායයෑමක් නිසා බදුල්ල - මහියංගනය පාර අවහිර වෙයි </b></a> <code>Jan 01, 202712:34 AM</code></li>
     <li><a href="News/2026-12-31/256966-11-5780.md"><b>ගෙවුණු මාස 11ට ඉන්ධන ආනයන වියදම අ. ඩො. මිලියන 5,780ක්</b></a> <code>Dec 31, 202610:08 PM</code></li>
     <li><a href="News/2026-12-31/256964-256964.md"><b>මැදවච්චිය අඹුසැමි යුවළ ඝාතනයේ සැකකරුවන් හඳුනාගැනේ</b></a> <code>Dec 31, 202609:46 PM</code></li>
     <li><a href="News/2026-12-31/256963-2028-5.md"><b>2028 ඔලිම්පික් උළෙලේ ක්‍රිකට් සඳහා කණ්ඩායම් 5ක් සෘජුව සුදුසුකම් ලබයි</b></a> <code>Dec 31, 202609:11 PM</code></li>
     <li><a href="News/2026-12-31/256962-256962.md"><b>වර්ජනය අතරතුර ගුවන් සේවක සාමාජිකයින්ට බලපෑම් කළැයි කියා මානව හිමිකම් කොමිසමට පැමිණිල්ලක්</b></a> <code>Dec 31, 202608:03 PM</code></li>
-    <li><a href="News/2026-12-31/256961-256961.md"><b>මෙරටින් පළමුවරට සොයාගත් මත්පෙති නිෂ්පාදනාගාරය ගැන තවත් තොරතුරු හෙළිවෙයි</b></a> <code>Dec 31, 202607:18 PM</code></li>
   </ul>
 </details>
 

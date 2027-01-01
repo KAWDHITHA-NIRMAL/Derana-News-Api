@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2027-01-01/256985-256985.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256985/MediaFile_20270101_083012_192.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/257002-257002.md">
+  <img src="https://media.adaderanasinhala.lk/articles/257002/MediaFile_20270101_143713_233.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කොළඹ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය තාවකාලිකව අත්හිටුවයි </h2>
+<h2>මැලේසියාවේදී අත්අඩංගුවට ගත් ලාංකිකයන් ගැන තවත් තොරතුරු හෙළිවෙයි - 'රස්තා චබී'ගේ කෙරුවාවත් එළියට</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2027-01-01/256985-256985.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/257002-257002.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2027-01-01/256991-10-11.md"><b>බුද්ධික පතිරණ සහ අනෙක් සැකකරුවන් 10 දෙනා 11 දක්වා රිමාන්ඩ්</b></a> <code>Jan 01, 202703:34 PM</code></li>
-    <li><a href="News/2027-01-01/256990-2026-81.md"><b>2026 වසරේදී රුපියල් බිලියන 81කට අධික මත්ද්‍රව්‍ය නාවික හමුදා භාරයට</b></a> <code>Jan 01, 202703:20 PM</code></li>
-    <li><a href="News/2027-01-01/256989-256989.md"><b>හුස්මට හුස්මක් - වැසි වනාන්තර සුරැකීමේ ජාතික වැඩසටහන අදින් ඇරඹේ</b></a> <code>Jan 01, 202702:37 PM</code></li>
-    <li><a href="News/2027-01-01/256988-256988.md"><b>පාර්ලිමේන්තුව නව වසරේ වැඩ අරඹයි</b></a> <code>Jan 01, 202702:26 PM</code></li>
-    <li><a href="News/2027-01-01/256986-256986.md"><b>මැලේසියාවේදී ශ්‍රී ලාංකිකයන් 93ක් අත්අඩංගුවට</b></a> <code>Jan 01, 202702:01 PM</code></li>
+    <li><a href="News/2027-01-01/257005-257005.md"><b>''ස්මාර්ට් පන්ති කාමර හදන්න මව්පියන්ගෙන් මුදල් එකතුකරන්න එපා'' - අගමැති</b></a> <code>Jan 01, 202709:41 PM</code></li>
+    <li><a href="News/2027-01-01/257004-257004.md"><b>පාපැදි සවාරියක් නිසා හෙට පාරේ ට්‍රැෆික් -  රියදුරන්ට දැනුම්දීමක්</b></a> <code>Jan 01, 202709:15 PM</code></li>
+    <li><a href="News/2027-01-01/257003-T20.md"><b>නවසීලන්ත සංචාරයේ ශ්‍රී ලංකා T20 සංචිතය නම් කරයි - නායකත්වය පවන්ට</b></a> <code>Jan 01, 202708:14 PM</code></li>
+    <li><a href="News/2027-01-01/257001-257001.md"><b>රාජ්‍ය සේවක දිවුරුම සමගින් ආරක්ෂක අමාත්‍යාංශය නව වසරේ රාජකාරි අරඹයි</b></a> <code>Jan 01, 202707:18 PM</code></li>
+    <li><a href="News/2027-01-01/257000-257000.md"><b>ගිනියම් වෙන දේශපාලනය මැද මහින්දගේ ඇස්වල කඳුළු - එට්කා ගැන කියන්න දිලිත් ගමට</b></a> <code>Jan 01, 202705:49 PM</code></li>
   </ul>
 </details>
 

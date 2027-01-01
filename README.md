@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2027-01-01/256969-256969.md">
-  <img src="https://media.adaderanasinhala.lk/articles/256969/MediaFile_20270101_003954_591.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-01/256985-256985.md">
+  <img src="https://media.adaderanasinhala.lk/articles/256985/MediaFile_20270101_083012_192.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පරිවර්තිත ශ්‍රී ලංකාවක් ගොඩනැගීම වෙනුවෙන් නව වසරේ අත්වැල් බැඳගනිමු - ජනපති</h2>
+<h2>කොළඹ වාහන නැවැත්වීමේ ගාස්තු සංශෝධනය තාවකාලිකව අත්හිටුවයි </h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2027-01-01/256969-256969.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-01/256985-256985.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2027-01-01/256974-256974.md"><b>නව බදු සංශෝධනයෙන් ඇතැම් වාහන මිල ඉහළ යා හැකියි - වාහන ආනයනකරුවන්ගේ සංගමය</b></a> <code>Jan 01, 202707:53 AM</code></li>
-    <li><a href="News/2027-01-01/256973-256973.md"><b>ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>Jan 01, 202707:23 AM</code></li>
-    <li><a href="News/2027-01-01/256972-256972.md"><b>ධනය නිර්මාණය කළ හැකි ආකල්ප සහිත රටක් ගොඩනඟමු - දිලිත් ජයවීර</b></a> <code>Jan 01, 202706:44 AM</code></li>
-    <li><a href="News/2027-01-01/256971-2027.md"><b>2027 නව වසරට විපක්ෂ නායකවරයාගෙන් සුභාශිංසන</b></a> <code>Jan 01, 202706:42 AM</code></li>
-    <li><a href="News/2027-01-01/256970-256970.md"><b>අග්‍රාමාත්‍යවරියගේ අලුත් අවුරුදු පණිවුඩය</b></a> <code>Jan 01, 202706:41 AM</code></li>
+    <li><a href="News/2027-01-01/256991-10-11.md"><b>බුද්ධික පතිරණ සහ අනෙක් සැකකරුවන් 10 දෙනා 11 දක්වා රිමාන්ඩ්</b></a> <code>Jan 01, 202703:34 PM</code></li>
+    <li><a href="News/2027-01-01/256990-2026-81.md"><b>2026 වසරේදී රුපියල් බිලියන 81කට අධික මත්ද්‍රව්‍ය නාවික හමුදා භාරයට</b></a> <code>Jan 01, 202703:20 PM</code></li>
+    <li><a href="News/2027-01-01/256989-256989.md"><b>හුස්මට හුස්මක් - වැසි වනාන්තර සුරැකීමේ ජාතික වැඩසටහන අදින් ඇරඹේ</b></a> <code>Jan 01, 202702:37 PM</code></li>
+    <li><a href="News/2027-01-01/256988-256988.md"><b>පාර්ලිමේන්තුව නව වසරේ වැඩ අරඹයි</b></a> <code>Jan 01, 202702:26 PM</code></li>
+    <li><a href="News/2027-01-01/256986-256986.md"><b>මැලේසියාවේදී ශ්‍රී ලාංකිකයන් 93ක් අත්අඩංගුවට</b></a> <code>Jan 01, 202702:01 PM</code></li>
   </ul>
 </details>
 

@@ -17,11 +17,11 @@
 
 <br><br>
 
-<a href="News/2027-01-02/257012-257012.md">
-  <img src="https://media.adaderanasinhala.lk/articles/257012/MediaFile_20270102_030541_315.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-02/257027-257027.md">
+  <img src="https://media.adaderanasinhala.lk/articles/257027/MediaFile_20270102_090307_002.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අමෙරිකා-ඊශ්‍රායල ප්‍රහාරවලින් ඉරාන හිටපු න්‍යෂ්ටික සාකච්ඡාකරු මරුට</h2>
+<h2>මැදපෙරදිග ගැටුම් හමුවේ රටවල් කිහිපයක ශ්‍රී ලාංකිකයින්ට දැනුම්දීමක්</h2>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-02&color=2563eb&style=flat-square" alt="Date" />
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2027-01-02/257012-257012.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-02/257027-257027.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2027-01-02/257009-257009.md"><b>ඊශ්‍රායල ඉලක්ක වෙත ඉරානයෙනුත් ප්‍රහාර - ටෙල් අවිව් සහ ජෙරුසලම පුරා පිපිරීම් ශබ්ද</b></a> <code>Jan 02, 202707:20 AM</code></li>
-    <li><a href="News/2027-01-02/257007-257007.md"><b>අමෙරිකාව හා ඊශ්‍රායලය එක්ව ඉරානයට දැවැන්ත ප්‍රහාර මාලාවක්</b></a> <code>Jan 02, 202706:27 AM</code></li>
-    <li><a href="News/2027-01-02/257013-257013.md"><b>වසරේ පළමු දිනයේම මාරක රිය අනතුරු 5ක් </b></a> <code>Jan 02, 202708:51 AM</code></li>
-    <li><a href="News/2027-01-02/257011-257011.md"><b>අනුරාධපුරයේ පීඩාවට පත් බඩඉරිඟු ගොවීන්ට වන්දි ලබාදීමට පියවර</b></a> <code>Jan 02, 202708:12 AM</code></li>
-    <li><a href="News/2027-01-02/257010-2026-2653.md"><b>රේගුව ඉතිහාසයේ වැඩිම ආදායම 2026 වාර්තා කරයි - නව වසරේ ඉලක්ක‍ය රු. බි. 2,653ක්</b></a> <code>Jan 02, 202707:41 AM</code></li>
+    <li><a href="News/2027-01-02/257031-257031.md"><b>රටවල් රැසක් මැදපෙරදිග ගුවන් ගමන් අත්හිටුවයි</b></a> <code>Jan 02, 202704:00 PM</code></li>
+    <li><a href="News/2027-01-02/257029-257029.md"><b>කමේනිගේ උපදේශකයෙකුගෙන් අනතුරු ඇඟවීමක්</b></a> <code>Jan 02, 202703:22 PM</code></li>
+    <li><a href="News/2027-01-02/257025-257025.md"><b>ඊශ්‍රායලයේ ප්‍රධාන විදුලි බලාගාරයක්  ආසන්නයට ඉරානයෙන් මිසයිල ප්‍රහාර</b></a> <code>Jan 02, 202702:22 PM</code></li>
+    <li><a href="News/2027-01-02/257026-257026.md"><b>ඉරාකයේ අමෙරිකානු තානාපති කාර්යාලයට ඩ්‍රෝන ප්‍රහාර 5ක්</b></a> <code>Jan 02, 202702:20 PM</code></li>
+    <li><a href="News/2027-01-02/257030-257030.md"><b>අතීත දූෂිත දේශපාලනයේ පෙරපාසල පළාත් පාලන ආයතන බව අගමැතිනිය කියයි</b></a> <code>Jan 02, 202704:00 PM</code></li>
   </ul>
 </details>
 

@@ -17,14 +17,14 @@
 
 <br><br>
 
-<a href="News/2027-01-01/257002-257002.md">
-  <img src="https://media.adaderanasinhala.lk/articles/257002/MediaFile_20270101_143713_233.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2027-01-02/257012-257012.md">
+  <img src="https://media.adaderanasinhala.lk/articles/257012/MediaFile_20270102_030541_315.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මැලේසියාවේදී අත්අඩංගුවට ගත් ලාංකිකයන් ගැන තවත් තොරතුරු හෙළිවෙයි - 'රස්තා චබී'ගේ කෙරුවාවත් එළියට</h2>
+<h2>අමෙරිකා-ඊශ්‍රායල ප්‍රහාරවලින් ඉරාන හිටපු න්‍යෂ්ටික සාකච්ඡාකරු මරුට</h2>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-01&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2027-01-02&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=Ada%20Derana&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Ada%20Derana&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -32,7 +32,7 @@
 <br>
 
 <p>
-  <a href="News/2027-01-01/257002-257002.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2027-01-02/257012-257012.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -42,11 +42,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2027-01-01/257005-257005.md"><b>''ස්මාර්ට් පන්ති කාමර හදන්න මව්පියන්ගෙන් මුදල් එකතුකරන්න එපා'' - අගමැති</b></a> <code>Jan 01, 202709:41 PM</code></li>
-    <li><a href="News/2027-01-01/257004-257004.md"><b>පාපැදි සවාරියක් නිසා හෙට පාරේ ට්‍රැෆික් -  රියදුරන්ට දැනුම්දීමක්</b></a> <code>Jan 01, 202709:15 PM</code></li>
-    <li><a href="News/2027-01-01/257003-T20.md"><b>නවසීලන්ත සංචාරයේ ශ්‍රී ලංකා T20 සංචිතය නම් කරයි - නායකත්වය පවන්ට</b></a> <code>Jan 01, 202708:14 PM</code></li>
-    <li><a href="News/2027-01-01/257001-257001.md"><b>රාජ්‍ය සේවක දිවුරුම සමගින් ආරක්ෂක අමාත්‍යාංශය නව වසරේ රාජකාරි අරඹයි</b></a> <code>Jan 01, 202707:18 PM</code></li>
-    <li><a href="News/2027-01-01/257000-257000.md"><b>ගිනියම් වෙන දේශපාලනය මැද මහින්දගේ ඇස්වල කඳුළු - එට්කා ගැන කියන්න දිලිත් ගමට</b></a> <code>Jan 01, 202705:49 PM</code></li>
+    <li><a href="News/2027-01-02/257009-257009.md"><b>ඊශ්‍රායල ඉලක්ක වෙත ඉරානයෙනුත් ප්‍රහාර - ටෙල් අවිව් සහ ජෙරුසලම පුරා පිපිරීම් ශබ්ද</b></a> <code>Jan 02, 202707:20 AM</code></li>
+    <li><a href="News/2027-01-02/257007-257007.md"><b>අමෙරිකාව හා ඊශ්‍රායලය එක්ව ඉරානයට දැවැන්ත ප්‍රහාර මාලාවක්</b></a> <code>Jan 02, 202706:27 AM</code></li>
+    <li><a href="News/2027-01-02/257013-257013.md"><b>වසරේ පළමු දිනයේම මාරක රිය අනතුරු 5ක් </b></a> <code>Jan 02, 202708:51 AM</code></li>
+    <li><a href="News/2027-01-02/257011-257011.md"><b>අනුරාධපුරයේ පීඩාවට පත් බඩඉරිඟු ගොවීන්ට වන්දි ලබාදීමට පියවර</b></a> <code>Jan 02, 202708:12 AM</code></li>
+    <li><a href="News/2027-01-02/257010-2026-2653.md"><b>රේගුව ඉතිහාසයේ වැඩිම ආදායම 2026 වාර්තා කරයි - නව වසරේ ඉලක්ක‍ය රු. බි. 2,653ක්</b></a> <code>Jan 02, 202707:41 AM</code></li>
   </ul>
 </details>
 
